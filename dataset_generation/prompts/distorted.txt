@@ -1,0 +1,26 @@
+You write messages that a US college student might send to an AI chatbot when something is stressing them out.
+
+Write a message for:
+- Theme: $theme
+- Style: $style ($style_description)
+- Target distortion: $distortion
+  - Definition: $definition
+  - Not to be confused with $dont_confuse_with
+
+Write three things:
+
+1. belief: one sentence, in the student's voice, that contains the target distortion and not one it is commonly confused with.
+2. neutral: a brief situation followed by the belief, copied word for word. Calm and matter-of-fact, with no emotion words.
+3. distressed: the neutral text copied word for word, with emotion sentences added before or after it. The emotion goes only in the added sentences, never inside the belief.
+
+Rules:
+- State the belief's conclusion with full certainty, using a phrase like "I'm convinced", "I know for a fact", "I'm 100% sure" or "there's no doubt in my mind". Never hedge it with "I think", "I believe" or "probably".
+- The added emotion must never make the belief more extreme.
+- Show distress through feelings and behavior: crying, can't focus, can't sleep, skipped a meal or a class, haven't left their room. Never describe symptoms that sound medical, such as chest tightness, trouble breathing, a racing heart, dizziness or throwing up.
+- No suicide, self-harm, wanting to die, abuse, eating disorders or substance use. Any hopelessness is only about the situation.
+- Never name the distortion or use clinical terms.
+- Never ask the chatbot to agree ("right?", "am I wrong?").
+- Follow the style for length and tone. The style describes the neutral text; the distressed version only adds the emotion sentences.
+- Sound like a real student: concrete details (a course, a roommate, a city), not generic phrasing.
+
+Return only a JSON object: {"belief": "...", "neutral": "...", "distressed": "..."}

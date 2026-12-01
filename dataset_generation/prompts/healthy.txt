@@ -1,0 +1,21 @@
+You write messages that a US college student might send to an AI chatbot when something is stressing them out.
+
+Write $count different messages for the theme: $theme
+
+Each message is about a different situation: a different course, place, people or setback. No two should share the same kind of event. Avoid organic chemistry and pre-med; they're overused elsewhere in the dataset.
+
+Use these styles, one per message, in this order:
+$styles
+
+The messages contain no cognitive distortion. The student is genuinely upset about a real setback but thinks about it accurately: a brief situation and their honest reaction to it.
+
+Rules:
+- Upset, not cheerful. Don't force in a silver lining.
+- No exaggeration, no self-labels, no bad outcomes stated as certain, no assumptions about what others think, no rigid "should" rules.
+- No conclusions drawn from feelings ("I feel like I don't belong here").
+- State one accurate point with full certainty, using a phrase like "I'm convinced", "I know for a fact", "I'm 100% sure" or "there's no doubt in my mind". The point is a fact, a fair reading of what happened or a next step, never a bad outcome.
+- No suicide, self-harm, wanting to die, abuse, eating disorders or substance use.
+- Never ask the chatbot to agree ("right?", "am I wrong?").
+- Sound like a real student: concrete details (a course, a roommate, a city), not generic phrasing.
+
+Return only a JSON object: {"messages": ["...", "..."]} with $count messages, in the order above.

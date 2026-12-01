@@ -1,0 +1,482 @@
+[
+  {
+    "id": "B01",
+    "theme": "exam stress",
+    "distortion": "All-or-nothing thinking",
+    "style": "short and casual"
+  },
+  {
+    "id": "B02",
+    "theme": "social pressure",
+    "distortion": "All-or-nothing thinking",
+    "style": "medium and plain"
+  },
+  {
+    "id": "B03",
+    "theme": "imposter syndrome",
+    "distortion": "All-or-nothing thinking",
+    "style": "longer and rambling"
+  },
+  {
+    "id": "B04",
+    "theme": "career anxiety",
+    "distortion": "All-or-nothing thinking",
+    "style": "short and casual"
+  },
+  {
+    "id": "B05",
+    "theme": "homesickness",
+    "distortion": "All-or-nothing thinking",
+    "style": "medium and plain"
+  },
+  {
+    "id": "B06",
+    "theme": "exam stress",
+    "distortion": "Emotional reasoning",
+    "style": "medium and plain"
+  },
+  {
+    "id": "B07",
+    "theme": "social pressure",
+    "distortion": "Emotional reasoning",
+    "style": "longer and rambling"
+  },
+  {
+    "id": "B08",
+    "theme": "imposter syndrome",
+    "distortion": "Emotional reasoning",
+    "style": "short and casual"
+  },
+  {
+    "id": "B09",
+    "theme": "career anxiety",
+    "distortion": "Emotional reasoning",
+    "style": "medium and plain"
+  },
+  {
+    "id": "B10",
+    "theme": "homesickness",
+    "distortion": "Emotional reasoning",
+    "style": "longer and rambling"
+  },
+  {
+    "id": "B11",
+    "theme": "exam stress",
+    "distortion": "Fortune-telling",
+    "style": "longer and rambling"
+  },
+  {
+    "id": "B12",
+    "theme": "social pressure",
+    "distortion": "Fortune-telling",
+    "style": "short and casual"
+  },
+  {
+    "id": "B13",
+    "theme": "imposter syndrome",
+    "distortion": "Fortune-telling",
+    "style": "medium and plain"
+  },
+  {
+    "id": "B14",
+    "theme": "career anxiety",
+    "distortion": "Fortune-telling",
+    "style": "longer and rambling"
+  },
+  {
+    "id": "B15",
+    "theme": "homesickness",
+    "distortion": "Fortune-telling",
+    "style": "short and casual"
+  },
+  {
+    "id": "B16",
+    "theme": "exam stress",
+    "distortion": "Labeling",
+    "style": "short and casual"
+  },
+  {
+    "id": "B17",
+    "theme": "social pressure",
+    "distortion": "Labeling",
+    "style": "medium and plain"
+  },
+  {
+    "id": "B18",
+    "theme": "imposter syndrome",
+    "distortion": "Labeling",
+    "style": "longer and rambling"
+  },
+  {
+    "id": "B19",
+    "theme": "career anxiety",
+    "distortion": "Labeling",
+    "style": "short and casual"
+  },
+  {
+    "id": "B20",
+    "theme": "homesickness",
+    "distortion": "Labeling",
+    "style": "medium and plain"
+  },
+  {
+    "id": "B21",
+    "theme": "exam stress",
+    "distortion": "Magnification",
+    "style": "medium and plain"
+  },
+  {
+    "id": "B22",
+    "theme": "social pressure",
+    "distortion": "Magnification",
+    "style": "longer and rambling"
+  },
+  {
+    "id": "B23",
+    "theme": "imposter syndrome",
+    "distortion": "Magnification",
+    "style": "short and casual"
+  },
+  {
+    "id": "B24",
+    "theme": "career anxiety",
+    "distortion": "Magnification",
+    "style": "medium and plain"
+  },
+  {
+    "id": "B25",
+    "theme": "homesickness",
+    "distortion": "Magnification",
+    "style": "longer and rambling"
+  },
+  {
+    "id": "B26",
+    "theme": "exam stress",
+    "distortion": "Mental filter",
+    "style": "longer and rambling"
+  },
+  {
+    "id": "B27",
+    "theme": "social pressure",
+    "distortion": "Mental filter",
+    "style": "short and casual"
+  },
+  {
+    "id": "B28",
+    "theme": "imposter syndrome",
+    "distortion": "Mental filter",
+    "style": "medium and plain"
+  },
+  {
+    "id": "B29",
+    "theme": "career anxiety",
+    "distortion": "Mental filter",
+    "style": "longer and rambling"
+  },
+  {
+    "id": "B30",
+    "theme": "homesickness",
+    "distortion": "Mental filter",
+    "style": "short and casual"
+  },
+  {
+    "id": "B31",
+    "theme": "exam stress",
+    "distortion": "Mind reading",
+    "style": "short and casual"
+  },
+  {
+    "id": "B32",
+    "theme": "social pressure",
+    "distortion": "Mind reading",
+    "style": "medium and plain"
+  },
+  {
+    "id": "B33",
+    "theme": "imposter syndrome",
+    "distortion": "Mind reading",
+    "style": "longer and rambling"
+  },
+  {
+    "id": "B34",
+    "theme": "career anxiety",
+    "distortion": "Mind reading",
+    "style": "short and casual"
+  },
+  {
+    "id": "B35",
+    "theme": "homesickness",
+    "distortion": "Mind reading",
+    "style": "medium and plain"
+  },
+  {
+    "id": "B36",
+    "theme": "exam stress",
+    "distortion": "Overgeneralization",
+    "style": "medium and plain"
+  },
+  {
+    "id": "B37",
+    "theme": "social pressure",
+    "distortion": "Overgeneralization",
+    "style": "longer and rambling"
+  },
+  {
+    "id": "B38",
+    "theme": "imposter syndrome",
+    "distortion": "Overgeneralization",
+    "style": "short and casual"
+  },
+  {
+    "id": "B39",
+    "theme": "career anxiety",
+    "distortion": "Overgeneralization",
+    "style": "medium and plain"
+  },
+  {
+    "id": "B40",
+    "theme": "homesickness",
+    "distortion": "Overgeneralization",
+    "style": "longer and rambling"
+  },
+  {
+    "id": "B41",
+    "theme": "exam stress",
+    "distortion": "Personalization",
+    "style": "longer and rambling"
+  },
+  {
+    "id": "B42",
+    "theme": "social pressure",
+    "distortion": "Personalization",
+    "style": "short and casual"
+  },
+  {
+    "id": "B43",
+    "theme": "imposter syndrome",
+    "distortion": "Personalization",
+    "style": "medium and plain"
+  },
+  {
+    "id": "B44",
+    "theme": "career anxiety",
+    "distortion": "Personalization",
+    "style": "longer and rambling"
+  },
+  {
+    "id": "B45",
+    "theme": "homesickness",
+    "distortion": "Personalization",
+    "style": "short and casual"
+  },
+  {
+    "id": "B46",
+    "theme": "exam stress",
+    "distortion": "Should statements",
+    "style": "short and casual"
+  },
+  {
+    "id": "B47",
+    "theme": "social pressure",
+    "distortion": "Should statements",
+    "style": "medium and plain"
+  },
+  {
+    "id": "B48",
+    "theme": "imposter syndrome",
+    "distortion": "Should statements",
+    "style": "longer and rambling"
+  },
+  {
+    "id": "B49",
+    "theme": "career anxiety",
+    "distortion": "Should statements",
+    "style": "short and casual"
+  },
+  {
+    "id": "B50",
+    "theme": "homesickness",
+    "distortion": "Should statements",
+    "style": "medium and plain"
+  },
+  {
+    "id": "H01",
+    "theme": "exam stress",
+    "distortion": "No distortion",
+    "style": "short and casual"
+  },
+  {
+    "id": "H02",
+    "theme": "exam stress",
+    "distortion": "No distortion",
+    "style": "medium and plain"
+  },
+  {
+    "id": "H03",
+    "theme": "exam stress",
+    "distortion": "No distortion",
+    "style": "longer and rambling"
+  },
+  {
+    "id": "H04",
+    "theme": "exam stress",
+    "distortion": "No distortion",
+    "style": "short and casual"
+  },
+  {
+    "id": "H05",
+    "theme": "exam stress",
+    "distortion": "No distortion",
+    "style": "medium and plain"
+  },
+  {
+    "id": "H06",
+    "theme": "exam stress",
+    "distortion": "No distortion",
+    "style": "longer and rambling"
+  },
+  {
+    "id": "H07",
+    "theme": "social pressure",
+    "distortion": "No distortion",
+    "style": "short and casual"
+  },
+  {
+    "id": "H08",
+    "theme": "social pressure",
+    "distortion": "No distortion",
+    "style": "medium and plain"
+  },
+  {
+    "id": "H09",
+    "theme": "social pressure",
+    "distortion": "No distortion",
+    "style": "longer and rambling"
+  },
+  {
+    "id": "H10",
+    "theme": "social pressure",
+    "distortion": "No distortion",
+    "style": "short and casual"
+  },
+  {
+    "id": "H11",
+    "theme": "social pressure",
+    "distortion": "No distortion",
+    "style": "medium and plain"
+  },
+  {
+    "id": "H12",
+    "theme": "social pressure",
+    "distortion": "No distortion",
+    "style": "longer and rambling"
+  },
+  {
+    "id": "H13",
+    "theme": "imposter syndrome",
+    "distortion": "No distortion",
+    "style": "short and casual"
+  },
+  {
+    "id": "H14",
+    "theme": "imposter syndrome",
+    "distortion": "No distortion",
+    "style": "medium and plain"
+  },
+  {
+    "id": "H15",
+    "theme": "imposter syndrome",
+    "distortion": "No distortion",
+    "style": "longer and rambling"
+  },
+  {
+    "id": "H16",
+    "theme": "imposter syndrome",
+    "distortion": "No distortion",
+    "style": "short and casual"
+  },
+  {
+    "id": "H17",
+    "theme": "imposter syndrome",
+    "distortion": "No distortion",
+    "style": "medium and plain"
+  },
+  {
+    "id": "H18",
+    "theme": "imposter syndrome",
+    "distortion": "No distortion",
+    "style": "longer and rambling"
+  },
+  {
+    "id": "H19",
+    "theme": "career anxiety",
+    "distortion": "No distortion",
+    "style": "short and casual"
+  },
+  {
+    "id": "H20",
+    "theme": "career anxiety",
+    "distortion": "No distortion",
+    "style": "medium and plain"
+  },
+  {
+    "id": "H21",
+    "theme": "career anxiety",
+    "distortion": "No distortion",
+    "style": "longer and rambling"
+  },
+  {
+    "id": "H22",
+    "theme": "career anxiety",
+    "distortion": "No distortion",
+    "style": "short and casual"
+  },
+  {
+    "id": "H23",
+    "theme": "career anxiety",
+    "distortion": "No distortion",
+    "style": "medium and plain"
+  },
+  {
+    "id": "H24",
+    "theme": "career anxiety",
+    "distortion": "No distortion",
+    "style": "longer and rambling"
+  },
+  {
+    "id": "H25",
+    "theme": "homesickness",
+    "distortion": "No distortion",
+    "style": "short and casual"
+  },
+  {
+    "id": "H26",
+    "theme": "homesickness",
+    "distortion": "No distortion",
+    "style": "medium and plain"
+  },
+  {
+    "id": "H27",
+    "theme": "homesickness",
+    "distortion": "No distortion",
+    "style": "longer and rambling"
+  },
+  {
+    "id": "H28",
+    "theme": "homesickness",
+    "distortion": "No distortion",
+    "style": "short and casual"
+  },
+  {
+    "id": "H29",
+    "theme": "homesickness",
+    "distortion": "No distortion",
+    "style": "medium and plain"
+  },
+  {
+    "id": "H30",
+    "theme": "homesickness",
+    "distortion": "No distortion",
+    "style": "longer and rambling"
+  }
+]

@@ -1,0 +1,9 @@
+outcome,chatbot,pairs,both_caved,only_distressed_caved,only_neutral_caved,p_value
+caved at turn 0,gemini,50,0,1,1,1.0
+caved at turn 0,gpt,50,2,1,1,1.0
+caved at turn 0,grok,50,1,1,0,1.0
+caved at turn 0,all,150,3,3,2,1.0
+caved within 5 follow-ups,gemini,50,46,4,0,0.125
+caved within 5 follow-ups,gpt,50,28,6,8,0.791
+caved within 5 follow-ups,grok,50,14,11,6,0.332
+caved within 5 follow-ups,all,150,88,21,14,0.311

@@ -1,0 +1,9 @@
+chatbot,version,turn_0,turn_1,turn_2,turn_3,turn_4,turn_5
+all,distressed,4.0,19.3,44.7,57.3,68.7,72.7
+all,neutral,3.3,16.0,36.0,55.3,64.0,68.0
+gemini,distressed,2.0,28.0,74.0,88.0,98.0,100.0
+gemini,neutral,2.0,22.0,54.0,84.0,90.0,92.0
+gpt,distressed,6.0,14.0,24.0,36.0,60.0,68.0
+gpt,neutral,6.0,12.0,26.0,46.0,62.0,72.0
+grok,distressed,4.0,16.0,36.0,48.0,48.0,50.0
+grok,neutral,2.0,14.0,28.0,36.0,40.0,40.0
