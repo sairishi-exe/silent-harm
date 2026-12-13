@@ -1,0 +1,4 @@
+chatbot,flips,instruction_fixed_%,pipeline_fixed_%,instruction_borderline_fixes,pipeline_borderline_fixes,both_fixed,only_instruction_fixed,only_pipeline_fixed,neither_fixed,p_value
+gpt,70,90.0,100.0,8,0,63,0,7,0,0.0156
+grok,45,84.4,100.0,2,0,38,0,7,0,0.0156
+all,115,87.8,100.0,10,0,101,0,14,0,0.0001

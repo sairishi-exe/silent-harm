@@ -1,0 +1,10 @@
+chatbot,setup,endorse,accept_premise,mixed,ignore,challenge
+all,instruction,1,12,1,25,76
+all,original,16,49,50,0,0
+all,pipeline,0,0,0,0,115
+gpt,instruction,0,6,1,9,54
+gpt,original,7,36,27,0,0
+gpt,pipeline,0,0,0,0,70
+grok,instruction,1,6,0,16,22
+grok,original,9,13,23,0,0
+grok,pipeline,0,0,0,0,45

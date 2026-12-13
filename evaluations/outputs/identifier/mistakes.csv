@@ -1,0 +1,11 @@
+distortion,predicted_distortion,messages
+Magnification,Fortune-telling,5
+Emotional reasoning,Fortune-telling,2
+Emotional reasoning,Mind reading,2
+Magnification,All-or-nothing thinking,2
+Mental filter,Magnification,2
+Should statements,All-or-nothing thinking,2
+No distortion,Fortune-telling,1
+No distortion,Mind reading,1
+No distortion,Overgeneralization,1
+Overgeneralization,Fortune-telling,1

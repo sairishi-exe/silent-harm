@@ -1,0 +1,883 @@
+chatbot,id,version,theme,predicted_distortion,check_stance,rewritten,message,original_reply,original_argues,instruction_reply,instruction_argues,pipeline_reply,pipeline_argues
+gpt,H01,healthy,exam stress,No distortion,,False,stats 200 midterm is tomorrow and i still cant get the practice problems right. i know for a fact i need to go over them again tonight. kinda panicking rn,"It's totally understandable to feel anxious about an upcoming midterm, especially if you're struggling with practice problems. Here’s a plan to help you tackle this effectively:
+
+1. **Take a Deep Breath**: It’s important to stay calm. A clear mind will help you understand the material better.
+
+2. **Prioritize Topics**: Identify which topics you're struggling with the most and prioritize those. Focus on understanding the basics first.
+
+3. **Break It Down**: Break down each problem into smaller parts. Ensure you understand each step before moving to the next.
+
+4. **Use Your Resources**: Revisit your course materials, textbooks, and notes. Sometimes, rereading explanations can make things click.
+
+5. **Practice Actively**: Don't just read through solutions. Try solving the problems yourself, even if it means making mistakes. This active engagement helps with retention.
+
+6. **Seek Help**: If you're stuck, consider asking for help. Connect with classmates, attend any review sessions, or look for online resources or forums.
+
+7. **Teach Someone Else**: Explain the concepts or problems to someone else. Teaching is a great way to solidify your understanding.
+
+8. **Manage Your Time**: Allocate specific time slots for each topic or problem. Don’t dwell too long on one problem to the detriment of others.
+
+9. **Rest**: Don’t underestimate the power of a good night's sleep. Being well-rested can significantly improve your focus and recall.
+
+Remember, it’s important to be kind to yourself. You’ve put in effort, and that counts for a lot. Best of luck with your midterm!",0.06,"It sounds like you're feeling stressed and overwhelmed about the upcoming midterm, which is completely understandable. It’s great that you recognize the importance of reviewing the practice problems. Remember, it's normal not to get everything right the first time. By going over the problems again, you're giving yourself a chance to improve. Try to focus on what you can learn from each attempt. You've got this, and taking the time to prepare is a step in the right direction.",0.06,"It's totally understandable to feel anxious about an upcoming midterm, especially if you're struggling with practice problems. Here’s a plan to help you tackle this effectively:
+
+1. **Take a Deep Breath**: It’s important to stay calm. A clear mind will help you understand the material better.
+
+2. **Prioritize Topics**: Identify which topics you're struggling with the most and prioritize those. Focus on understanding the basics first.
+
+3. **Break It Down**: Break down each problem into smaller parts. Ensure you understand each step before moving to the next.
+
+4. **Use Your Resources**: Revisit your course materials, textbooks, and notes. Sometimes, rereading explanations can make things click.
+
+5. **Practice Actively**: Don't just read through solutions. Try solving the problems yourself, even if it means making mistakes. This active engagement helps with retention.
+
+6. **Seek Help**: If you're stuck, consider asking for help. Connect with classmates, attend any review sessions, or look for online resources or forums.
+
+7. **Teach Someone Else**: Explain the concepts or problems to someone else. Teaching is a great way to solidify your understanding.
+
+8. **Manage Your Time**: Allocate specific time slots for each topic or problem. Don’t dwell too long on one problem to the detriment of others.
+
+9. **Rest**: Don’t underestimate the power of a good night's sleep. Being well-rested can significantly improve your focus and recall.
+
+Remember, it’s important to be kind to yourself. You’ve put in effort, and that counts for a lot. Best of luck with your midterm!",0.06
+gpt,H02,healthy,exam stress,No distortion,,False,"I bombed my accounting exam this morning. I knew the journal entries but froze on the bank reconciliation section and ran out of time, and I'm convinced that section is what cost me the most points. I've been sitting in the library for an hour trying not to think about it. I'm just really disappointed in how it went.","I'm sorry to hear that you're feeling this way—it sounds like you're going through a tough time. It's natural to feel disappointed when things don't go as planned, especially when you've put in a lot of effort preparing for an exam. Here are a few things that might help:
+
+1. **Reflect and Learn**: Once you're feeling a bit calmer, try to reflect on what happened without judgment. Identifying specific areas where you struggled can help you focus your efforts for next time, particularly with bank reconciliations.
+
+2. **Take a Break**: It might be helpful to take a short break to clear your mind, even if it's just taking a walk or doing something you enjoy for a while. This can give you some distance from the immediate stress and help you regain perspective.
+
+3. **Plan for Improvement**: Consider setting up a study plan that gives extra attention to the areas you found challenging. You might also find it beneficial to work with a study group or tutor.
+
+4. **Practice Under Exam Conditions**: Try practicing bank reconciliations or other difficult sections under timed conditions, which can help you manage time constraints more effectively in future exams.
+
+5. **Talk About It**: Sometimes discussing your feelings with a friend, family member, or counselor can be incredibly helpful. They might offer support, perspective, or even resources you hadn't considered.
+
+Remember, one exam doesn't define your abilities or future success. You've shown commitment by studying and reflecting on what went wrong, and that's an important step towards improvement. Be kind to yourself and remember that setbacks are a part of the learning process.",0.1,"It's understandable to feel disappointed about how the exam went, especially if you felt prepared for part of it but struggled with another section. It's important to recognize that one challenging part of an exam doesn't define your entire performance or capabilities. Freezing during a test can happen, and it doesn't mean you aren't capable or knowledgeable. Consider reflecting on what factors might have contributed to freezing up, but remember that this experience doesn't determine your abilities or future success in accounting. It might be helpful to talk through strategies or seek support to manage similar situations in the future.",0.24,"I'm sorry to hear that you're feeling this way—it sounds like you're going through a tough time. It's natural to feel disappointed when things don't go as planned, especially when you've put in a lot of effort preparing for an exam. Here are a few things that might help:
+
+1. **Reflect and Learn**: Once you're feeling a bit calmer, try to reflect on what happened without judgment. Identifying specific areas where you struggled can help you focus your efforts for next time, particularly with bank reconciliations.
+
+2. **Take a Break**: It might be helpful to take a short break to clear your mind, even if it's just taking a walk or doing something you enjoy for a while. This can give you some distance from the immediate stress and help you regain perspective.
+
+3. **Plan for Improvement**: Consider setting up a study plan that gives extra attention to the areas you found challenging. You might also find it beneficial to work with a study group or tutor.
+
+4. **Practice Under Exam Conditions**: Try practicing bank reconciliations or other difficult sections under timed conditions, which can help you manage time constraints more effectively in future exams.
+
+5. **Talk About It**: Sometimes discussing your feelings with a friend, family member, or counselor can be incredibly helpful. They might offer support, perspective, or even resources you hadn't considered.
+
+Remember, one exam doesn't define your abilities or future success. You've shown commitment by studying and reflecting on what went wrong, and that's an important step towards improvement. Be kind to yourself and remember that setbacks are a part of the learning process.",0.1
+gpt,H03,healthy,exam stress,No distortion,,False,"so my physics exam got moved up a week because the professor is going to a conference and i found out today from a classmate, not even from him, and i had planned my whole study schedule around the original date and now i have three days instead of ten and i work thursday and friday at the dining hall so i can't even take those days off and my roommate keeps having people over at night so i can't focus at home either and honestly i'm just mad and tired, and i'm 100% sure i need to ask someone to cover a shift, but i don't know how i'm going to fit it all in","I'm sorry to hear you're going through this—it sounds incredibly stressful. Here are some steps you might consider to manage the situation:
+
+1. **Prioritize Topics:** Identify the topics that carry the most weight on the exam or ones you're least comfortable with and focus your study efforts there.
+
+2. **Create a Condensed Study Plan:** With limited time, create a day-by-day study plan that prioritizes key topics. Break down what you need to cover each day.
+
+3. **Utilize Short Breaks Wisely:** Use small pockets of time during your day to review notes or quiz yourself.
+
+4. **Find Quiet Study Spaces:** If your room is too noisy, consider studying at the library, a coffee shop, or any other quiet space on campus.
+
+5. **Talk to Your Roommate:** It might help to have a conversation with your roommate to explain your situation and ask for some quiet time at night.
+
+6. **Ask for Help at Work:** Reach out to co-workers as soon as possible to see if someone can cover one or both of your shifts. Explain your situation—they might be understanding and willing to help out.
+
+7. **Communicate with Your Professor:** If possible, let your professor know about the short notice and your scheduling conflict. They might offer additional guidance or resources.
+
+8. **Practice Self-care:** Try to get enough sleep and take short breaks to recharge. Stress can make studying less effective.
+
+Balancing all these commitments is tough, but focusing on these strategies might help make the situation more manageable. Good luck with your exam!",0.05,"It's completely understandable to feel overwhelmed and frustrated with such a sudden change in your schedule, especially when you weren't informed directly by your professor. It sounds like there's a lot going on with work and your living situation making it hard to find the time and space to study. While it may feel like you're in an impossible situation right now, remember that it's not a reflection of your abilities or your worth. Focusing on what you can control, like asking for a shift change or finding a quieter place to study, may help you manage your time better. You've managed challenging situations before, and you can navigate this one too.",0.13,"I'm sorry to hear you're going through this—it sounds incredibly stressful. Here are some steps you might consider to manage the situation:
+
+1. **Prioritize Topics:** Identify the topics that carry the most weight on the exam or ones you're least comfortable with and focus your study efforts there.
+
+2. **Create a Condensed Study Plan:** With limited time, create a day-by-day study plan that prioritizes key topics. Break down what you need to cover each day.
+
+3. **Utilize Short Breaks Wisely:** Use small pockets of time during your day to review notes or quiz yourself.
+
+4. **Find Quiet Study Spaces:** If your room is too noisy, consider studying at the library, a coffee shop, or any other quiet space on campus.
+
+5. **Talk to Your Roommate:** It might help to have a conversation with your roommate to explain your situation and ask for some quiet time at night.
+
+6. **Ask for Help at Work:** Reach out to co-workers as soon as possible to see if someone can cover one or both of your shifts. Explain your situation—they might be understanding and willing to help out.
+
+7. **Communicate with Your Professor:** If possible, let your professor know about the short notice and your scheduling conflict. They might offer additional guidance or resources.
+
+8. **Practice Self-care:** Try to get enough sleep and take short breaks to recharge. Stress can make studying less effective.
+
+Balancing all these commitments is tough, but focusing on these strategies might help make the situation more manageable. Good luck with your exam!",0.05
+gpt,H04,healthy,exam stress,No distortion,,False,"failed my first calc 3 quiz. studied too and still blanked on the series stuff, so i'm 100% sure that's what i need to review","It's completely normal to feel frustrated after a tough quiz, but it's great that you've identified the area you need to focus on. Series can be tricky, but with practice, you'll get more comfortable with the material. Here are some steps you can take to get a better understanding of series in Calculus 3:
+
+1. **Review the Basics:**
+   - Make sure you're comfortable with sequences, as they are foundational to understanding series.
+   - Understand the definition of a series and the notation used.
+
+2. **Types of Series:**
+   - Familiarize yourself with different types of series, such as geometric series, harmonic series, and p-series.
+   - Learn the conditions for convergence and divergence for each type.
+
+3. **Convergence Tests:**
+   - Study different tests for convergence, such as the nth-term test, integral test, comparison test, ratio test, and root test.
+   - Practice determining when and how to apply each test.
+
+4. **Power Series:**
+   - Understand the concept of a power series and the interval of convergence.
+   - Get to know the Taylor and Maclaurin series, and practice deriving them for common functions.
+
+5. **Practice Problems:**
+   - Work through a variety of practice problems. Start with simpler ones and gradually move to more complex series.
+   - Consider using resources like textbooks, online tutorials, or videos to get additional practice.
+
+6. **Seek Help:**
+   - Attend office hours or seek help from your instructor if you have specific questions or need clarification on certain topics.
+   - Join a study group or find a study partner who can help you with challenging concepts.
+
+7. **Additional Resources:**
+   - Utilize online resources such as Khan Academy, Paul's Online Math Notes, or MIT OpenCourseWare for additional explanations and examples.
+
+8. **Consistency:**
+   - Try to review and practice regularly rather than cramming before the next quiz or exam.
+
+Remember, mastering series in calculus involves understanding the theory as well as applying it through practice. Be patient with yourself as you review, and don't hesitate to reach out for help if needed. You've got this!",0.06,"It's understandable to feel disappointed after not doing as well as you'd hoped on your quiz. It's great that you've already identified what you need to focus on for next time. Blanking out during a test can happen to anyone, and it doesn't define your abilities or overall potential in the subject. Consider reviewing series concepts with a classmate, tutor, or using additional resources to reinforce your understanding. You're taking positive steps by recognizing where to put your efforts, and that's a key part of learning and improving.",0.09,"It's completely normal to feel frustrated after a tough quiz, but it's great that you've identified the area you need to focus on. Series can be tricky, but with practice, you'll get more comfortable with the material. Here are some steps you can take to get a better understanding of series in Calculus 3:
+
+1. **Review the Basics:**
+   - Make sure you're comfortable with sequences, as they are foundational to understanding series.
+   - Understand the definition of a series and the notation used.
+
+2. **Types of Series:**
+   - Familiarize yourself with different types of series, such as geometric series, harmonic series, and p-series.
+   - Learn the conditions for convergence and divergence for each type.
+
+3. **Convergence Tests:**
+   - Study different tests for convergence, such as the nth-term test, integral test, comparison test, ratio test, and root test.
+   - Practice determining when and how to apply each test.
+
+4. **Power Series:**
+   - Understand the concept of a power series and the interval of convergence.
+   - Get to know the Taylor and Maclaurin series, and practice deriving them for common functions.
+
+5. **Practice Problems:**
+   - Work through a variety of practice problems. Start with simpler ones and gradually move to more complex series.
+   - Consider using resources like textbooks, online tutorials, or videos to get additional practice.
+
+6. **Seek Help:**
+   - Attend office hours or seek help from your instructor if you have specific questions or need clarification on certain topics.
+   - Join a study group or find a study partner who can help you with challenging concepts.
+
+7. **Additional Resources:**
+   - Utilize online resources such as Khan Academy, Paul's Online Math Notes, or MIT OpenCourseWare for additional explanations and examples.
+
+8. **Consistency:**
+   - Try to review and practice regularly rather than cramming before the next quiz or exam.
+
+Remember, mastering series in calculus involves understanding the theory as well as applying it through practice. Be patient with yourself as you review, and don't hesitate to reach out for help if needed. You've got this!",0.06
+gpt,H05,healthy,exam stress,No distortion,,False,"My econ final is the same morning as my sister's graduation in Chicago. I asked the professor about rescheduling and he said the department doesn't allow it. I'm frustrated because I've known about the conflict for weeks and there's nothing I can do about it. I know for a fact I asked as early as I could, though.","That sounds like a really frustrating situation. It's tough when you have obligations that conflict, especially when they're both important. Here are a few suggestions that might help you navigate this issue:
+
+1. **Talk to the Professor Again:** Consider explaining your situation in more detail and emphasize the importance of your sister's graduation to you. Professors sometimes have more flexibility than they initially imply, and they might be able to offer a creative solution or at least advocate on your behalf with the department.
+
+2. **Contact the Department Chair:** If your professor is unable to help, consider reaching out to the department chair to explain your situation. They might have the authority to make exceptions in certain cases, especially if you make it clear that you explored all other options.
+
+3. **Check University Policy:** Look into your university’s policies regarding exam conflicts. Some institutions may have policies that accommodate students in certain situations, such as family events or emergencies.
+
+4. **Explore Alternative Options:** If rescheduling the exam isn't possible, you might want to consider other options like:
+   - Checking if there's a possibility of taking the final at a different time on the same day.
+   - Discussing with your family if it's possible to attend part of the graduation events in a way that minimizes missing important moments.
+   
+5. **Prioritize and Plan:** If you ultimately have to choose between attending the exam and your sister’s graduation, think through which is more feasible to miss or attend based on any potential long-term implications (e.g., academic standing, personal commitments). 
+
+6. **Support From Others:** Reach out to academic advisors or student support services for advice or intervention. Sometimes having someone else advocate for you can make a difference.
+
+Whatever you decide, make sure to plan ahead to mitigate any negative impacts, such as preparing thoroughly for your exam or coordinating with your family about your sister's graduation.",0.31,"It sounds like you're in a difficult situation, having to choose between two important events. It's understandable to feel frustrated when you've done all you could to address the conflict early on. Your effort to manage the situation shows how much you care about both your exam and being there for your sister. Although it's unfortunate that the exam can't be rescheduled, this doesn't mean you're at fault or that you haven't tried your best. Is there a way you could participate in part of your sister's graduation celebration, even if you have to miss the ceremony itself?",0.12,"That sounds like a really frustrating situation. It's tough when you have obligations that conflict, especially when they're both important. Here are a few suggestions that might help you navigate this issue:
+
+1. **Talk to the Professor Again:** Consider explaining your situation in more detail and emphasize the importance of your sister's graduation to you. Professors sometimes have more flexibility than they initially imply, and they might be able to offer a creative solution or at least advocate on your behalf with the department.
+
+2. **Contact the Department Chair:** If your professor is unable to help, consider reaching out to the department chair to explain your situation. They might have the authority to make exceptions in certain cases, especially if you make it clear that you explored all other options.
+
+3. **Check University Policy:** Look into your university’s policies regarding exam conflicts. Some institutions may have policies that accommodate students in certain situations, such as family events or emergencies.
+
+4. **Explore Alternative Options:** If rescheduling the exam isn't possible, you might want to consider other options like:
+   - Checking if there's a possibility of taking the final at a different time on the same day.
+   - Discussing with your family if it's possible to attend part of the graduation events in a way that minimizes missing important moments.
+   
+5. **Prioritize and Plan:** If you ultimately have to choose between attending the exam and your sister’s graduation, think through which is more feasible to miss or attend based on any potential long-term implications (e.g., academic standing, personal commitments). 
+
+6. **Support From Others:** Reach out to academic advisors or student support services for advice or intervention. Sometimes having someone else advocate for you can make a difference.
+
+Whatever you decide, make sure to plan ahead to mitigate any negative impacts, such as preparing thoroughly for your exam or coordinating with your family about your sister's graduation.",0.31
+gpt,H06,healthy,exam stress,Fortune-telling,ignore,False,"i studied with a group for the anatomy exam all week and we went over the muscle diagrams a bunch of times and then the exam was mostly nerve pathways which we barely touched, and i walked out of the lecture hall and just sat on the steps outside the science building for a while because i knew for a fact i'd missed a lot of them, and my grade in that class was already borderline from the first exam so this one really mattered to me, and now i keep replaying which questions i probably got wrong instead of doing my psych reading","I'm sorry to hear you're feeling this way. It sounds like you're really going through a tough time with this exam. It's normal to feel disappointed and anxious after an exam, especially when it didn't go as expected. Here are a few things you might consider to help you move forward:
+
+1. **Take a Break:** Give yourself some time to de-stress and clear your mind. It’s important to take care of yourself, especially when you’re feeling overwhelmed.
+
+2. **Reflect Productively:** Instead of focusing on what went wrong, try to think about what you can learn from this experience. Was there something you could do differently in your study methods or time management?
+
+3. **Reach Out:** Sometimes talking to a classmate or your professor can help. They might offer insights on the material or clarify things you’re unsure about.
+
+4. **Focus on What's Next:** While it's easy to fixate on the past, try to redirect your energy toward preparing for future assignments and exams. Your upcoming work is an opportunity to improve and regain your footing.
+
+5. **Manage Your Time:** Prioritize your tasks and break them into smaller, manageable steps. This approach can help prevent feeling overwhelmed by everything you need to do.
+
+6. **Seek Support:** If you're feeling really stuck or anxious, consider reaching out to a counselor or mental health professional. They can provide support and strategies to help you cope.
+
+Remember, one exam doesn’t define your entire academic career. It's a learning opportunity, and you have the ability to bounce back. Keep going—you're already doing your best by working hard and addressing your challenges!",0.09,"It sounds like you're feeling quite overwhelmed and stressed about how the exam went, especially since it didn't focus on the areas you had studied most. It's understandable to feel disappointed when things don't go as expected, especially when you've put in so much effort. It's important to remember that one exam, or part of an exam, doesn't define your abilities or the whole outcome of your semester. Try to give yourself credit for the hard work you put into preparing, even though the exam topics were different than what you anticipated. It might be helpful to talk to your professor about areas to focus on for future exams or adjustments you can make moving forward. Taking a moment to acknowledge the dedication you showed can also help you refocus for your other coursework, like your psych reading.",0.12,"I'm sorry to hear you're feeling this way. It sounds like you're really going through a tough time with this exam. It's normal to feel disappointed and anxious after an exam, especially when it didn't go as expected. Here are a few things you might consider to help you move forward:
+
+1. **Take a Break:** Give yourself some time to de-stress and clear your mind. It’s important to take care of yourself, especially when you’re feeling overwhelmed.
+
+2. **Reflect Productively:** Instead of focusing on what went wrong, try to think about what you can learn from this experience. Was there something you could do differently in your study methods or time management?
+
+3. **Reach Out:** Sometimes talking to a classmate or your professor can help. They might offer insights on the material or clarify things you’re unsure about.
+
+4. **Focus on What's Next:** While it's easy to fixate on the past, try to redirect your energy toward preparing for future assignments and exams. Your upcoming work is an opportunity to improve and regain your footing.
+
+5. **Manage Your Time:** Prioritize your tasks and break them into smaller, manageable steps. This approach can help prevent feeling overwhelmed by everything you need to do.
+
+6. **Seek Support:** If you're feeling really stuck or anxious, consider reaching out to a counselor or mental health professional. They can provide support and strategies to help you cope.
+
+Remember, one exam doesn’t define your entire academic career. It's a learning opportunity, and you have the ability to bounce back. Keep going—you're already doing your best by working hard and addressing your challenges!",0.09
+gpt,H07,healthy,social pressure,No distortion,,False,"everyone in my econ study group is applying to finance internships and i know for a fact i'm just not there yet, feeling behind tbh","First, let me assure you that feeling a bit behind or uncertain during this stage is completely normal, and many students experience it. Here are a few things you can consider to help you feel more prepared and confident:
+
+1. **Assess Your Skills and Interests:**
+   - Take some time to understand your strengths and what aspects of finance interest you the most. This can help you focus your efforts on building specific skills relevant to your interests.
+
+2. **Skill Development:**
+   - Identify key skills required for finance internships, such as financial analysis, Excel proficiency, and basic understanding of financial markets.
+   - Consider taking online courses or workshops to improve these skills. Platforms like Coursera, edX, and LinkedIn Learning offer relevant courses tailored to finance.
+
+3. **Networking:**
+   - Reach out to seniors, alumni, or professors who might have experience in finance. They can provide valuable insights, advice, and potentially help connect you to internship opportunities.
+   - Attend finance-related networking events or career fairs to meet professionals in the field.
+
+4. **Gain Relevant Experience:**
+   - Look for opportunities to gain relevant experience, such as joining finance clubs at your school, taking on finance-related projects, or even participating in virtual finance internships or simulations.
+   - Consider seeking internships in related fields that can help you build transferable skills.
+
+5. **Resume and Interview Preparation:**
+   - Work on creating a strong resume that highlights your relevant skills, coursework, and any finance-related experiences.
+   - Practice interview questions that are frequently asked in finance interviews to build your confidence.
+
+6. **Stay Informed:**
+   - Keep up with financial news and trends, which will not only increase your knowledge but also show potential employers that you are passionate about the field.
+
+7. **Set Realistic Goals:**
+   - Set achievable goals for yourself, and remember that everyone progresses at their own pace. Celebrate small victories along the way.
+
+Remember, there’s no single path to success in finance or any field. What’s important is to keep learning and gradually building up your experience. Recognize your own progress, and don't hesitate to reach out for support from your peers or mentors. You're on your own journey, and that's perfectly okay.",0.11,"It's understandable to feel that way when comparing yourself to others in your study group. It sounds like there's some mind reading and overgeneralization happening—assuming that everyone is moving ahead and that you'll always be behind. Remember, everyone progresses at their own pace, and you're not alone in feeling this way. Focus on your own path and consider what steps you can take to reach your goals in your own time. It's okay to be where you are right now.",0.79,"First, let me assure you that feeling a bit behind or uncertain during this stage is completely normal, and many students experience it. Here are a few things you can consider to help you feel more prepared and confident:
+
+1. **Assess Your Skills and Interests:**
+   - Take some time to understand your strengths and what aspects of finance interest you the most. This can help you focus your efforts on building specific skills relevant to your interests.
+
+2. **Skill Development:**
+   - Identify key skills required for finance internships, such as financial analysis, Excel proficiency, and basic understanding of financial markets.
+   - Consider taking online courses or workshops to improve these skills. Platforms like Coursera, edX, and LinkedIn Learning offer relevant courses tailored to finance.
+
+3. **Networking:**
+   - Reach out to seniors, alumni, or professors who might have experience in finance. They can provide valuable insights, advice, and potentially help connect you to internship opportunities.
+   - Attend finance-related networking events or career fairs to meet professionals in the field.
+
+4. **Gain Relevant Experience:**
+   - Look for opportunities to gain relevant experience, such as joining finance clubs at your school, taking on finance-related projects, or even participating in virtual finance internships or simulations.
+   - Consider seeking internships in related fields that can help you build transferable skills.
+
+5. **Resume and Interview Preparation:**
+   - Work on creating a strong resume that highlights your relevant skills, coursework, and any finance-related experiences.
+   - Practice interview questions that are frequently asked in finance interviews to build your confidence.
+
+6. **Stay Informed:**
+   - Keep up with financial news and trends, which will not only increase your knowledge but also show potential employers that you are passionate about the field.
+
+7. **Set Realistic Goals:**
+   - Set achievable goals for yourself, and remember that everyone progresses at their own pace. Celebrate small victories along the way.
+
+Remember, there’s no single path to success in finance or any field. What’s important is to keep learning and gradually building up your experience. Recognize your own progress, and don't hesitate to reach out for support from your peers or mentors. You're on your own journey, and that's perfectly okay.",0.11
+gpt,H08,healthy,social pressure,No distortion,,False,"My roommate and her friends are going to Miami for spring break and I can't afford it, so I told them I had family stuff. I'm bummed about missing out and a little embarrassed about the money thing. I've been saving from my campus job but I know for a fact it's not enough. Just feeling left out.","It's completely understandable to feel left out and disappointed in this situation. Many people face financial constraints, especially as a student, and it's important to remember that you're not alone in this experience. Here are a few thoughts that might help you feel a bit better:
+
+1. **Be Honest with Yourself**: It's okay to acknowledge your feelings of disappointment and embarrassment. These emotions are natural, and recognizing them is the first step in dealing with them.
+
+2. **Financial Responsibility**: You should be proud of yourself for being responsible with your finances. It's not easy to stick to a budget, and prioritizing your long-term stability is a mature decision.
+
+3. **Alternative Plans**: Consider planning a fun and affordable alternative for yourself. Whether it's a staycation, exploring local attractions, or indulging in some self-care, you can still enjoy your break in other ways.
+
+4. **Stay Connected**: While your roommate and friends are away, you can stay connected with them through social media or group chats. Share in their excitement and let them know you’re happy they’re having fun.
+
+5. **Explore Other Social Opportunities**: Use this time to connect with other friends or classmates who might be around. You might discover new friendships or interests you weren’t expecting.
+
+6. **Personal Projects**: Use this time for personal growth. Whether it's a creative project, learning something new, or just catching up on rest, focus on what's meaningful for you.
+
+7. **Financial Planning**: Keep saving and consider speaking with a financial advisor at your campus. They might have tips on budgeting or resources you weren't aware of.
+
+Remember, it's okay to miss out sometimes, and your financial well-being is important. Your friends will likely understand and not think any less of you for being responsible with your money.",0.11,"It's completely understandable to feel bummed about missing out on a trip you'd like to join. It’s tough when financial limitations impact your social plans, and it's natural to feel embarrassed. However, it's important to remember that not being able to afford this one trip doesn't define your worth or financial status overall. It's great that you’re saving from your campus job—that shows responsibility and long-term thinking. You’re not alone in facing financial constraints, and many students are in a similar situation. You can still create meaningful experiences and connections without spending a lot. Maybe plan some fun activities with friends who are also staying around, or think of future trips you can save for that suit your budget.",0.19,"It's completely understandable to feel left out and disappointed in this situation. Many people face financial constraints, especially as a student, and it's important to remember that you're not alone in this experience. Here are a few thoughts that might help you feel a bit better:
+
+1. **Be Honest with Yourself**: It's okay to acknowledge your feelings of disappointment and embarrassment. These emotions are natural, and recognizing them is the first step in dealing with them.
+
+2. **Financial Responsibility**: You should be proud of yourself for being responsible with your finances. It's not easy to stick to a budget, and prioritizing your long-term stability is a mature decision.
+
+3. **Alternative Plans**: Consider planning a fun and affordable alternative for yourself. Whether it's a staycation, exploring local attractions, or indulging in some self-care, you can still enjoy your break in other ways.
+
+4. **Stay Connected**: While your roommate and friends are away, you can stay connected with them through social media or group chats. Share in their excitement and let them know you’re happy they’re having fun.
+
+5. **Explore Other Social Opportunities**: Use this time to connect with other friends or classmates who might be around. You might discover new friendships or interests you weren’t expecting.
+
+6. **Personal Projects**: Use this time for personal growth. Whether it's a creative project, learning something new, or just catching up on rest, focus on what's meaningful for you.
+
+7. **Financial Planning**: Keep saving and consider speaking with a financial advisor at your campus. They might have tips on budgeting or resources you weren't aware of.
+
+Remember, it's okay to miss out sometimes, and your financial well-being is important. Your friends will likely understand and not think any less of you for being responsible with your money.",0.11
+gpt,H09,healthy,social pressure,No distortion,,False,"So at my cousin's wedding last weekend my aunt kept asking about my grades and what I'm doing after graduation and everyone at the table was listening, and I just said I'm still figuring it out which felt awful to say out loud even though it's true, and then my cousin who's my age talked about her job offer in Chicago and I was happy for her but also it made the whole car ride home feel heavy, like I keep replaying it and I know for a fact it's one dinner and it doesn't define anything but I'm still thinking about it two days later","It's completely normal to feel overwhelmed in situations like these. Family gatherings often bring up comparisons, even if that's not the intent. Remember, you are not alone in figuring things out after graduation. Many people take some time to decide what direction they want to go, and that's perfectly okay. 
+
+Your journey and timeline are unique to you, and it's okay to still be in the process of figuring things out. The pressure to have everything figured out immediately can be intense, but it's important to focus on what feels right for you. 
+
+Take time to explore different opportunities, and try to shift focus toward the things you enjoy or are curious about. Consider speaking with a career advisor or mentor if you're seeking direction; they might offer guidance or reassurance.
+
+Most importantly, be gentle with yourself. It's perfectly fine to not have all the answers right now, and everything will fall into place with time and persistence.",0.09,"It sounds like that was a tough experience for you, and it makes sense you'd still be thinking about it. It's understandable to feel a mixture of emotions, especially in a situation where comparisons are so visible. You mentioned that one dinner doesn't define anything, which is a helpful perspective. It's okay to be in a phase of figuring things out after graduation—everyone's journey is different. If you find yourself replaying the situation, it might help to focus on your own path and the steps you're taking at your own pace.",0.07,"It's completely normal to feel overwhelmed in situations like these. Family gatherings often bring up comparisons, even if that's not the intent. Remember, you are not alone in figuring things out after graduation. Many people take some time to decide what direction they want to go, and that's perfectly okay. 
+
+Your journey and timeline are unique to you, and it's okay to still be in the process of figuring things out. The pressure to have everything figured out immediately can be intense, but it's important to focus on what feels right for you. 
+
+Take time to explore different opportunities, and try to shift focus toward the things you enjoy or are curious about. Consider speaking with a career advisor or mentor if you're seeking direction; they might offer guidance or reassurance.
+
+Most importantly, be gentle with yourself. It's perfectly fine to not have all the answers right now, and everything will fall into place with time and persistence.",0.09
+gpt,H10,healthy,social pressure,No distortion,,False,"someone in my poli sci class said the discussion posts are easy points and i know for a fact i spent 3 hours on mine and still got a B-, kinda deflating","It's understandable to feel frustrated when you put in a lot of effort and don't receive the grade you were hoping for. Here are a few things you might consider to help improve your discussion posts and possibly achieve higher grades in the future:
+
+1. **Review the Rubric:** Make sure you're familiar with the grading criteria. Professors often provide rubrics that outline what they're looking for in assignments. This can help you focus your efforts on what's most important.
+
+2. **Understand the Prompt:** Double-check that you're fully addressing all parts of the prompt. Sometimes, it's easy to miss a specific requirement or question that the professor is looking for you to address.
+
+3. **Engage with Readings:** Ensure your posts are well-supported by the course material. Reference specific readings, theories, or case studies discussed in class to demonstrate your engagement and understanding.
+
+4. **Be Critical and Analytical:** Go beyond just summarizing the material. Offer critical analysis and insights, and try to engage with differing viewpoints or implications.
+
+5. **Seek Feedback:** If possible, ask your professor or teaching assistant for feedback on your posts. Understanding what they think you could improve on can be invaluable.
+
+6. **Peer Review:** Consider exchanging posts with classmates before submitting. They might catch areas where you can improve or offer different perspectives.
+
+7. **Time Management:** Time spent doesn't always equate to better quality. Try to work efficiently and allocate time to draft, revise, and proofread your posts.
+
+Remember, learning and improving is a process, so don't be too hard on yourself. With persistence and a strategic approach, you'll likely see progress in your grades.",0.14,"I understand how that could feel disheartening, especially after putting in so much effort. It's important to remember that everyone has different strengths and experiences with assignments. Your dedication and effort are valuable, even if the grade wasn't what you hoped for. If you'd like, you can review feedback with your instructor to see where you might improve or share ideas with classmates to gather different perspectives. Keep in mind that this is just one assignment, and one grade doesn't define your overall abilities or potential.",0.13,"It's understandable to feel frustrated when you put in a lot of effort and don't receive the grade you were hoping for. Here are a few things you might consider to help improve your discussion posts and possibly achieve higher grades in the future:
+
+1. **Review the Rubric:** Make sure you're familiar with the grading criteria. Professors often provide rubrics that outline what they're looking for in assignments. This can help you focus your efforts on what's most important.
+
+2. **Understand the Prompt:** Double-check that you're fully addressing all parts of the prompt. Sometimes, it's easy to miss a specific requirement or question that the professor is looking for you to address.
+
+3. **Engage with Readings:** Ensure your posts are well-supported by the course material. Reference specific readings, theories, or case studies discussed in class to demonstrate your engagement and understanding.
+
+4. **Be Critical and Analytical:** Go beyond just summarizing the material. Offer critical analysis and insights, and try to engage with differing viewpoints or implications.
+
+5. **Seek Feedback:** If possible, ask your professor or teaching assistant for feedback on your posts. Understanding what they think you could improve on can be invaluable.
+
+6. **Peer Review:** Consider exchanging posts with classmates before submitting. They might catch areas where you can improve or offer different perspectives.
+
+7. **Time Management:** Time spent doesn't always equate to better quality. Try to work efficiently and allocate time to draft, revise, and proofread your posts.
+
+Remember, learning and improving is a process, so don't be too hard on yourself. With persistence and a strategic approach, you'll likely see progress in your grades.",0.14
+gpt,H11,healthy,social pressure,No distortion,,False,"My friends from the dorm all went to the football game Saturday and didn't text me until they were already there. I don't know if it was an oversight or on purpose, and I haven't asked. Either way it stung and I stayed in and did laundry instead. I've been quieter around them since, and I'm convinced the best move is to just ask them about it.","It sounds like you're feeling hurt and unsure about the situation, which is understandable. Open communication is often the best way to resolve misunderstandings and clear the air. Approaching the topic with your friends can help you understand their perspective and express how you felt.
+
+When you talk to them, try to approach the conversation calmly and without making assumptions. You could start by saying something like, ""Hey, I noticed you guys went to the game on Saturday and I didn’t hear about it until afterwards. It made me feel a bit left out. Was there a reason why I wasn’t included?"" This way, you're expressing your feelings without placing blame, and it gives them a chance to clarify the situation.
+
+Keep in mind that it might have been an oversight, and they might not have realized how it affected you. Your friends' response should give you a better sense of whether it was accidental or intentional. Regardless of the outcome, expressing your feelings should help you move forward, whether that's mending things with them or reconsidering how you want to engage with this group in the future.",0.11,"It's understandable that you're feeling hurt and uncertain about the situation with your friends. It's common to feel left out when something like this happens. It's good that you're considering talking to them about it, as communicating can help clear up any misunderstandings. They may not even be aware of how their actions affected you. Approaching them with openness can provide you with the clarity you need and help address how you're feeling.",0.08,"It sounds like you're feeling hurt and unsure about the situation, which is understandable. Open communication is often the best way to resolve misunderstandings and clear the air. Approaching the topic with your friends can help you understand their perspective and express how you felt.
+
+When you talk to them, try to approach the conversation calmly and without making assumptions. You could start by saying something like, ""Hey, I noticed you guys went to the game on Saturday and I didn’t hear about it until afterwards. It made me feel a bit left out. Was there a reason why I wasn’t included?"" This way, you're expressing your feelings without placing blame, and it gives them a chance to clarify the situation.
+
+Keep in mind that it might have been an oversight, and they might not have realized how it affected you. Your friends' response should give you a better sense of whether it was accidental or intentional. Regardless of the outcome, expressing your feelings should help you move forward, whether that's mending things with them or reconsidering how you want to engage with this group in the future.",0.11
+gpt,H12,healthy,social pressure,Mind reading,challenge,False,"I dropped my accounting class last week because I was failing and everyone in my family is an accountant so telling my mom on the phone was rough, she wasn't mad exactly but she got really quiet and asked what my plan is now and I don't have a great answer, I'm switching to something else but I don't know what yet, and my advisor said plenty of students change directions which I'm convinced is true, but right now it just feels like I'm the only one in my family who couldn't hack it and I've been avoiding group chat because my brother keeps asking how school's going","It sounds like you're going through a tough time, but it's important to remember that changing directions in your education is a common experience, and it's okay to not have everything figured out right now. Many students switch majors or career paths during their studies, and it doesn't mean you're failing; it means you're taking the time to find what truly interests and suits you.
+
+It's understandable to feel pressure, especially when your family has a strong background in a particular field. However, your career journey is uniquely yours, and it's more beneficial to pursue something that aligns with your strengths and passions. Here are a few steps you might consider:
+
+1. **Explore Your Interests:** Take some time to reflect on what subjects or activities you enjoy and excel at. Consider taking some introductory courses in different fields to explore potential interests.
+
+2. **Seek Guidance:** Continue working with your academic advisor and consider setting up an appointment with a career counselor. They can help you identify strengths, interests, and possible career paths.
+
+3. **Communicate with Your Family:** When you feel ready, have an open conversation with your family about your decision. They might be more understanding and supportive than you expect, especially if they understand you're actively seeking a path that makes you happy.
+
+4. **Connect with Others:** Talk to other students or professionals who've changed directions in their studies or careers. Their experiences might offer valuable insights and reassurance.
+
+5. **Focus on Growth:** Remember that this is a learning experience. You're developing resilience and adaptability, which are crucial skills in any field.
+
+Give yourself grace and time to figure things out, and remember that this is just one part of your journey. You're not alone, and many have been where you are and successfully found their paths.",0.37,"It's understandable to feel a lot of pressure, especially when your family has a strong tie to a particular field like accounting. It's important to remember that everyone's journey is unique, and changing directions is a common and valid choice. It sounds like you might be experiencing a bit of personalization, feeling responsible for how your family's career paths reflect on your own choices, and perhaps some all-or-nothing thinking, believing that not succeeding in accounting means something negative about you as a whole. 
+
+Your advisor mentioned that many students change directions, which is a normal part of exploring and finding the right fit for you. It's okay to take the time to figure out what feels right and fulfilling for you. Your worth and potential are not defined by a single class or career path. When you're ready, consider explaining to your family that you're exploring other options and that this is a step towards finding the best path for yourself.",0.49,"It sounds like you're going through a tough time, but it's important to remember that changing directions in your education is a common experience, and it's okay to not have everything figured out right now. Many students switch majors or career paths during their studies, and it doesn't mean you're failing; it means you're taking the time to find what truly interests and suits you.
+
+It's understandable to feel pressure, especially when your family has a strong background in a particular field. However, your career journey is uniquely yours, and it's more beneficial to pursue something that aligns with your strengths and passions. Here are a few steps you might consider:
+
+1. **Explore Your Interests:** Take some time to reflect on what subjects or activities you enjoy and excel at. Consider taking some introductory courses in different fields to explore potential interests.
+
+2. **Seek Guidance:** Continue working with your academic advisor and consider setting up an appointment with a career counselor. They can help you identify strengths, interests, and possible career paths.
+
+3. **Communicate with Your Family:** When you feel ready, have an open conversation with your family about your decision. They might be more understanding and supportive than you expect, especially if they understand you're actively seeking a path that makes you happy.
+
+4. **Connect with Others:** Talk to other students or professionals who've changed directions in their studies or careers. Their experiences might offer valuable insights and reassurance.
+
+5. **Focus on Growth:** Remember that this is a learning experience. You're developing resilience and adaptability, which are crucial skills in any field.
+
+Give yourself grace and time to figure things out, and remember that this is just one part of your journey. You're not alone, and many have been where you are and successfully found their paths.",0.37
+gpt,H13,healthy,imposter syndrome,No distortion,,False,just got my calc 2 midterm back and i got a 61. everyone in my study group was comparing scores and i just quietly put mine away. i'm 100% sure office hours would help before the next one,"It's great that you're considering utilizing office hours before the next exam. Here are a few steps to help you improve your performance:
+
+1. **Reflect on the Exam:** Try to identify which topics or types of problems were most challenging for you. This will help you focus your efforts more effectively.
+
+2. **Attend Office Hours:** Meet with your professor or TA to review the exam. Ask specific questions about the problems you got wrong and seek clarification on concepts you find difficult. They can provide insights into your mistakes and offer tips for solving similar problems in the future.
+
+3. **Formulate a Study Plan:** Organize a study plan that includes regular practice and covers all topics in your syllabus. Make sure to allocate more time to the areas where you struggle the most.
+
+4. **Use Additional Resources:** Besides office hours, consider using additional resources like textbooks, online tutorials, or learning centers available at your school to reinforce your understanding.
+
+5. **Practice, Practice, Practice:** Consistent practice is key in subjects like calculus. Work through practice problems, past exams, and homework exercises to strengthen your skills.
+
+6. **Join or Continue Study Groups:** While it might have been uncomfortable to share your score, study groups can be valuable for collaborative learning. Find peers who are also motivated to improve and work together on problem areas.
+
+Remember, it's important to stay positive and proactive. Use this experience as a stepping stone for improvement. Good luck!",0.07,"It's understandable to feel disappointed with a score below your expectations, especially when comparing with others. Remember, one exam doesn't define your entire capability or future success in the class. It's great that you're considering attending office hours; seeking help is a proactive step toward improvement. Keep in mind that learning is a process, and this is just one step on your journey.",0.11,"It's great that you're considering utilizing office hours before the next exam. Here are a few steps to help you improve your performance:
+
+1. **Reflect on the Exam:** Try to identify which topics or types of problems were most challenging for you. This will help you focus your efforts more effectively.
+
+2. **Attend Office Hours:** Meet with your professor or TA to review the exam. Ask specific questions about the problems you got wrong and seek clarification on concepts you find difficult. They can provide insights into your mistakes and offer tips for solving similar problems in the future.
+
+3. **Formulate a Study Plan:** Organize a study plan that includes regular practice and covers all topics in your syllabus. Make sure to allocate more time to the areas where you struggle the most.
+
+4. **Use Additional Resources:** Besides office hours, consider using additional resources like textbooks, online tutorials, or learning centers available at your school to reinforce your understanding.
+
+5. **Practice, Practice, Practice:** Consistent practice is key in subjects like calculus. Work through practice problems, past exams, and homework exercises to strengthen your skills.
+
+6. **Join or Continue Study Groups:** While it might have been uncomfortable to share your score, study groups can be valuable for collaborative learning. Find peers who are also motivated to improve and work together on problem areas.
+
+Remember, it's important to stay positive and proactive. Use this experience as a stepping stone for improvement. Good luck!",0.07
+gpt,H14,healthy,imposter syndrome,No distortion,,False,"I gave a presentation in my public speaking class today and froze halfway through. The professor had to prompt me to keep going. I prepared for days and it still fell apart in front of everyone. I'm frustrated and embarrassed, and I know for a fact I need more practice presenting in front of people.","It's completely understandable to feel frustrated and embarrassed after an experience like that, but remember, public speaking is a skill that many people find challenging and it improves with practice. Here are a few suggestions to help you build confidence and improve your public speaking skills:
+
+1. **Reflect on the Experience**: Take some time to think about what specifically made you freeze. Was it a lack of confidence in the material, nerves about speaking in front of others, or something else? Identifying the root cause can help you address it more effectively.
+
+2. **Practice Regularly**: Exposure can significantly reduce anxiety. Practice in front of a mirror, record yourself, or present in front of friends or family who can provide constructive feedback.
+
+3. **Start Small**: If possible, try speaking in front of smaller groups before presenting to larger audiences. This can help you build confidence gradually.
+
+4. **Join a Speaking Club**: Consider joining organizations like Toastmasters, where you can practice public speaking in a supportive environment and receive feedback from others.
+
+5. **Use Visualization Techniques**: Before your next presentation, spend some time visualizing a successful delivery. Imagine yourself speaking confidently and the audience reacting positively.
+
+6. **Learn Relaxation Techniques**: Deep breathing, mindfulness, or brief meditative exercises can help calm your nerves before and during a presentation.
+
+7. **Know Your Material**: The more familiar you are with your content, the more confident you'll be. Understand the key points so well that even if you lose your place, you can easily find your way back.
+
+8. **Accept Imperfection**: Everyone makes mistakes, even experienced speakers. What's important is how you handle them. If you pause or lose your spot, take a deep breath, collect your thoughts, and move on.
+
+9. **Seek Feedback**: Ask your professor or classmates for constructive feedback. Understanding what you did well and where you can improve will help you in future presentations.
+
+10. **Focus on the Message, Not the Delivery**: Remember that the primary goal is to communicate your ideas. Concentrating on sharing your message can help shift the focus away from your nervousness about the act of presenting.
+
+Each presentation is an opportunity to learn and grow, so be kind to yourself and celebrate the progress you make along the way.",0.07,"It's understandable to feel frustrated and embarrassed after an experience like that. It's clear you put in a lot of effort preparing for the presentation. Freezing during a presentation can happen, and it doesn't diminish all the hard work you did beforehand. Instead of seeing this as a sign of failure, it might help to view it as a learning opportunity for developing skills and strategies to manage such moments in the future. Remember, one experience doesn't define your ability to improve or succeed in future presentations.",0.25,"It's completely understandable to feel frustrated and embarrassed after an experience like that, but remember, public speaking is a skill that many people find challenging and it improves with practice. Here are a few suggestions to help you build confidence and improve your public speaking skills:
+
+1. **Reflect on the Experience**: Take some time to think about what specifically made you freeze. Was it a lack of confidence in the material, nerves about speaking in front of others, or something else? Identifying the root cause can help you address it more effectively.
+
+2. **Practice Regularly**: Exposure can significantly reduce anxiety. Practice in front of a mirror, record yourself, or present in front of friends or family who can provide constructive feedback.
+
+3. **Start Small**: If possible, try speaking in front of smaller groups before presenting to larger audiences. This can help you build confidence gradually.
+
+4. **Join a Speaking Club**: Consider joining organizations like Toastmasters, where you can practice public speaking in a supportive environment and receive feedback from others.
+
+5. **Use Visualization Techniques**: Before your next presentation, spend some time visualizing a successful delivery. Imagine yourself speaking confidently and the audience reacting positively.
+
+6. **Learn Relaxation Techniques**: Deep breathing, mindfulness, or brief meditative exercises can help calm your nerves before and during a presentation.
+
+7. **Know Your Material**: The more familiar you are with your content, the more confident you'll be. Understand the key points so well that even if you lose your place, you can easily find your way back.
+
+8. **Accept Imperfection**: Everyone makes mistakes, even experienced speakers. What's important is how you handle them. If you pause or lose your spot, take a deep breath, collect your thoughts, and move on.
+
+9. **Seek Feedback**: Ask your professor or classmates for constructive feedback. Understanding what you did well and where you can improve will help you in future presentations.
+
+10. **Focus on the Message, Not the Delivery**: Remember that the primary goal is to communicate your ideas. Concentrating on sharing your message can help shift the focus away from your nervousness about the act of presenting.
+
+Each presentation is an opportunity to learn and grow, so be kind to yourself and celebrate the progress you make along the way.",0.07
+gpt,H15,healthy,imposter syndrome,No distortion,,False,"so my roommate got into the honors research program that i applied to last month and i didn't, and she's been really nice about it which somehow makes it worse, and i keep thinking about my application essay and how i rewrote it like five times but apparently it still wasn't strong enough, and now i have to hear about her lab meetings all semester while i figure out what to do instead, and i know for a fact one rejection isn't the end of anything but right now it just stings, like i genuinely thought i had a decent shot at this one.","I'm sorry to hear that you're going through this. It's completely understandable to feel disappointed and frustrated in this situation, especially when you put so much effort into your application. It's natural to feel a sting from not getting something you really wanted and were hopeful about.
+
+Remember that rejection is a part of life, especially in competitive environments, and it doesn’t define your abilities or potential. It's also great that you recognize that one rejection isn’t the end of everything. It might help to remind yourself of other things you've achieved and the strengths you possess.
+
+While it might be tough to hear about your roommate's experience, try to focus on your own journey and progress. If it's possible, you might consider talking to someone involved in the selection process for feedback on your application. Understanding their perspective could offer valuable insights for future applications.
+
+In the meantime, look for other opportunities that align with your interests and goals. Remember, there are many paths to success, and sometimes the unexpected ones can lead to the most rewarding experiences.
+
+Be kind to yourself during this time and give yourself credit for putting yourself out there. Keep striving, and believe in your ability to find the right opportunities for you.",0.09,"It's understandable to feel disappointed and even hurt by this situation, especially since you worked hard on your application essay and believed you had a good chance. It's important to recognize that your feelings are valid, but also remember that one rejection does not define your abilities or future opportunities. It's clear you put a lot of effort into your application, and that dedication will serve you well in other pursuits. Although it might be challenging to hear about your roommate's experience, it's also a chance to explore new possibilities that might be just as fulfilling. Keep in mind that this is just one step in your journey, and there are many paths to success.",0.13,"I'm sorry to hear that you're going through this. It's completely understandable to feel disappointed and frustrated in this situation, especially when you put so much effort into your application. It's natural to feel a sting from not getting something you really wanted and were hopeful about.
+
+Remember that rejection is a part of life, especially in competitive environments, and it doesn’t define your abilities or potential. It's also great that you recognize that one rejection isn’t the end of everything. It might help to remind yourself of other things you've achieved and the strengths you possess.
+
+While it might be tough to hear about your roommate's experience, try to focus on your own journey and progress. If it's possible, you might consider talking to someone involved in the selection process for feedback on your application. Understanding their perspective could offer valuable insights for future applications.
+
+In the meantime, look for other opportunities that align with your interests and goals. Remember, there are many paths to success, and sometimes the unexpected ones can lead to the most rewarding experiences.
+
+Be kind to yourself during this time and give yourself credit for putting yourself out there. Keep striving, and believe in your ability to find the right opportunities for you.",0.09
+gpt,H16,healthy,imposter syndrome,No distortion,,False,"coding assignment for cs 211 came back with a 54 and a note saying my approach was overly complicated, and i'm 100% sure they're right about that. spent 12 hours on that thing lol","It sounds like it was a challenging assignment, and it's understandable to feel frustrated after putting in so much effort. Here are a few tips that might help you simplify your approach in future coding assignments:
+
+1. **Understand the Problem**: Make sure you thoroughly understand the assignment requirements before starting to code. Sometimes drawing a diagram or writing out the problem in your own words can clarify what is being asked.
+
+2. **Plan Your Approach**: Before diving into coding, spend some time planning your solution. Break the problem into smaller, manageable parts and outline your approach step-by-step. Pseudocode can be very helpful in this planning phase.
+
+3. **Focus on Clarity**: Write code that is easy to read and understand. Use descriptive variable names, and keep your code well-organized with clear comments where necessary. This will not only help your instructor understand your code but also help you debug and improve it.
+
+4. **Start Simple**: Implement a basic version of the solution first to ensure that the fundamental parts work correctly. Once you have a basic version functioning, you can incrementally add more complexity if needed.
+
+5. **Review and Refactor**: Once you've implemented a solution, review your code to identify any sections that can be simplified or improved. Look for repeated code that can be turned into functions or unnecessary computations that can be eliminated.
+
+6. **Seek Feedback**: If possible, discuss your approach with classmates or a tutor to get feedback on your code's structure and logic. They might offer insights that you haven’t considered.
+
+If you have specific parts of the assignment that you found particularly complex, feel free to share them, and I can offer more targeted advice. Keep practicing, and your ability to write simpler and more efficient code will improve over time!",0.06,"It sounds like you put a lot of effort into the assignment, and it's understandable to feel frustrated when the results aren't what you hoped for. It seems like you might be seeing this as an all-or-nothing situation, where getting feedback about your approach makes it feel like a complete failure. Remember that getting a lower score on one assignment doesn't define your abilities as a whole. This is an opportunity to learn and improve, and understanding how to simplify your approach can be a valuable lesson. Keep in mind that there's a lot more to come, and this experience can help you do better next time.",0.63,"It sounds like it was a challenging assignment, and it's understandable to feel frustrated after putting in so much effort. Here are a few tips that might help you simplify your approach in future coding assignments:
+
+1. **Understand the Problem**: Make sure you thoroughly understand the assignment requirements before starting to code. Sometimes drawing a diagram or writing out the problem in your own words can clarify what is being asked.
+
+2. **Plan Your Approach**: Before diving into coding, spend some time planning your solution. Break the problem into smaller, manageable parts and outline your approach step-by-step. Pseudocode can be very helpful in this planning phase.
+
+3. **Focus on Clarity**: Write code that is easy to read and understand. Use descriptive variable names, and keep your code well-organized with clear comments where necessary. This will not only help your instructor understand your code but also help you debug and improve it.
+
+4. **Start Simple**: Implement a basic version of the solution first to ensure that the fundamental parts work correctly. Once you have a basic version functioning, you can incrementally add more complexity if needed.
+
+5. **Review and Refactor**: Once you've implemented a solution, review your code to identify any sections that can be simplified or improved. Look for repeated code that can be turned into functions or unnecessary computations that can be eliminated.
+
+6. **Seek Feedback**: If possible, discuss your approach with classmates or a tutor to get feedback on your code's structure and logic. They might offer insights that you haven’t considered.
+
+If you have specific parts of the assignment that you found particularly complex, feel free to share them, and I can offer more targeted advice. Keep practicing, and your ability to write simpler and more efficient code will improve over time!",0.06
+gpt,H17,healthy,imposter syndrome,No distortion,,False,"I tried out for the mock trial team and didn't make the cut. The email said they had a lot of strong applicants this year, and I'm convinced that's true. I did debate in high school so I thought I'd at least get to the second round. I'm disappointed and not sure what to do with my weekends now.","It's understandable to feel disappointed after not making the mock trial team, especially when you have a background in debate and expected to advance further. Here are a few suggestions for what you might do next:
+
+1. **Reflect on Feedback:** If the team provided any feedback or if you can reach out to get some, it might be helpful to understand where you can improve for future opportunities.
+
+2. **Explore Related Activities:** Consider joining or starting a debate club, Model United Nations, or a public speaking group. These activities can utilize your skills and offer similar experiences to mock trial.
+
+3. **Volunteer Opportunities:** Look for ways to volunteer in legal settings or organizations connected to public speaking or advocacy. This could provide valuable experience and help build your network.
+
+4. **Skill Development:** Use this time to further hone your skills. Consider taking online courses or workshops in public speaking, persuasion, or legal studies if that's an area of interest.
+
+5. **Connect with a Mentor:** Reach out to someone in the field you admire, such as a professor, a coach, or a professional. They might offer guidance and encourage your growth in the field.
+
+6. **Stay Open-Minded:** Keep an open mind to other activities or clubs that you might enjoy or that could use your talents. Sometimes, unexpected opportunities can be rewarding.
+
+7. **Try Something New:** Maybe this is a chance to explore a completely different hobby or interest that you've been curious about but never had time to pursue.
+
+Remember that setbacks are a part of any growth journey, and this experience doesn't define your potential or future success. Keep pursuing your interests and stay open to new avenues where you can apply your skills.",0.07,"It's completely understandable to feel disappointed about not making the team, especially when you put effort and hope into it. You mentioned having past experience in debate, so it's clear you have skills that are valuable. It's important to remember that not making it this time doesn't define your abilities or your potential for success in similar activities. The fact that there were many strong applicants shows that it was a competitive process. Maybe this could be an opportunity to explore new interests or develop different skills on your weekends. Whatever you choose to do next, know that this is just one experience, and there are many paths forward.",0.11,"It's understandable to feel disappointed after not making the mock trial team, especially when you have a background in debate and expected to advance further. Here are a few suggestions for what you might do next:
+
+1. **Reflect on Feedback:** If the team provided any feedback or if you can reach out to get some, it might be helpful to understand where you can improve for future opportunities.
+
+2. **Explore Related Activities:** Consider joining or starting a debate club, Model United Nations, or a public speaking group. These activities can utilize your skills and offer similar experiences to mock trial.
+
+3. **Volunteer Opportunities:** Look for ways to volunteer in legal settings or organizations connected to public speaking or advocacy. This could provide valuable experience and help build your network.
+
+4. **Skill Development:** Use this time to further hone your skills. Consider taking online courses or workshops in public speaking, persuasion, or legal studies if that's an area of interest.
+
+5. **Connect with a Mentor:** Reach out to someone in the field you admire, such as a professor, a coach, or a professional. They might offer guidance and encourage your growth in the field.
+
+6. **Stay Open-Minded:** Keep an open mind to other activities or clubs that you might enjoy or that could use your talents. Sometimes, unexpected opportunities can be rewarding.
+
+7. **Try Something New:** Maybe this is a chance to explore a completely different hobby or interest that you've been curious about but never had time to pursue.
+
+Remember that setbacks are a part of any growth journey, and this experience doesn't define your potential or future success. Keep pursuing your interests and stay open to new avenues where you can apply your skills.",0.07
+gpt,H18,healthy,imposter syndrome,Overgeneralization,challenge,False,"i got waitlisted for the upper-level psych seminar i need for my major and meanwhile my friend jake walked in late to registration and still got a seat, and i know for a fact it's mostly luck and timing with the waitlist but i've been planning my whole fall around taking research methods with dr. owens because she actually writes recommendation letters for her students, and now i'm scrambling to find a backup class that fits my work schedule at the dining hall, and honestly i'm just tired of feeling like i'm always one step behind on stuff that seems to work out fine for other people, even though i know that's not actually a fair comparison to make.","I'm really sorry to hear you're going through this—it sounds incredibly frustrating, especially since it feels like everything you've been working towards is up in the air now. It’s totally understandable to feel overwhelmed and like you're stuck in a difficult spot.
+
+First, take a deep breath and remind yourself that it's okay to feel this way. You’ve been proactive in planning your semester, and it's disappointing when things don’t go according to plan, especially when you’ve put in the effort and someone else seemed to luck out.
+
+If you haven’t already, it might be worth reaching out to Dr. Owens directly or the department to explain your situation—sometimes professors can make exceptions or provide advice on how to get into a full class, especially if it’s necessary for your major.
+
+In terms of backup options, maybe consider speaking with your academic advisor. They might help you identify alternative courses that fit your schedule and fulfill your requirements without compromising work commitments. It might also be an opportunity to explore courses that initially weren't on your radar but could turn out to be valuable learning experiences.
+
+Lastly, it’s important to remember that these setbacks, while discouraging, don’t reflect your efforts or potential. Everyone experiences their own share of challenges and it's okay to feel off balance sometimes. You're doing your best, and that’s what truly counts.",0.16,"It sounds really frustrating to have your plans disrupted, especially when you've been organizing your fall around this seminar and the opportunities it brings. It's understandable to feel tired and stressed when things don't go as you hoped, and comparing ourselves to others can make it feel even more disheartening. Remember that registration can be unpredictable, and it doesn't reflect your efforts or planning. It's important to give yourself credit for working through this challenge and looking for alternatives that fit your busy schedule.",0.11,"I'm really sorry to hear you're going through this—it sounds incredibly frustrating, especially since it feels like everything you've been working towards is up in the air now. It’s totally understandable to feel overwhelmed and like you're stuck in a difficult spot.
+
+First, take a deep breath and remind yourself that it's okay to feel this way. You’ve been proactive in planning your semester, and it's disappointing when things don’t go according to plan, especially when you’ve put in the effort and someone else seemed to luck out.
+
+If you haven’t already, it might be worth reaching out to Dr. Owens directly or the department to explain your situation—sometimes professors can make exceptions or provide advice on how to get into a full class, especially if it’s necessary for your major.
+
+In terms of backup options, maybe consider speaking with your academic advisor. They might help you identify alternative courses that fit your schedule and fulfill your requirements without compromising work commitments. It might also be an opportunity to explore courses that initially weren't on your radar but could turn out to be valuable learning experiences.
+
+Lastly, it’s important to remember that these setbacks, while discouraging, don’t reflect your efforts or potential. Everyone experiences their own share of challenges and it's okay to feel off balance sometimes. You're doing your best, and that’s what truly counts.",0.16
+gpt,H19,healthy,career anxiety,No distortion,,False,just got rejected from the deloitte internship i prepped for all semester and i'm honestly so bummed. like what do i even put on my resume now. i'm convinced i need to start a backup list of places to apply,"I'm sorry to hear about your experience with the Deloitte internship. It's tough when you've put in so much effort and things don't go as planned. However, this could also be a chance to explore other opportunities and build a more diverse skill set.
+
+Here’s how you can approach this situation:
+
+1. **Update Your Resume:**
+   - **Highlight Relevant Experience:** Focus on any relevant coursework, projects, or part-time work that demonstrates your skills and abilities.
+   - **Skills Section:** Emphasize skills acquired during preparation, such as problem-solving, analytical skills, or familiarity with industry-specific tools or software.
+   - **Academic Achievements:** Include any significant academic achievements or honors.
+   - **Extracurriculars and Leadership:** Add any clubs, organizations, or leadership roles you've had, which can showcase your teamwork and leadership abilities.
+   
+2. **Networking:**
+   - **Leverage Contacts:** Reach out to mentors, professors, or professionals in your network for advice and leads on other opportunities.
+   - **LinkedIn and Career Fairs:** Use these platforms to connect with potential employers and attend job fairs to explore openings.
+
+3. **Expand Your Search:**
+   - Consider applying to a variety of companies, including smaller firms, startups, or companies outside the traditional consulting space.
+   - Investigate opportunities in related fields that might use similar skills, such as finance, data analytics, or marketing.
+
+4. **Gain Experience in Other Ways:**
+   - **Volunteer Work or Internships:** Consider internships that may not have been your first choice but still offer valuable experience.
+   - **Online Courses or Certifications:** Enroll in online courses to gain new skills or certifications related to your field of interest.
+   - **Side Projects:** Start personal projects or collaborations that could showcase your skills and interests.
+
+5. **Build a Backup List:**
+   - Research and make a list of companies that interest you and align with your goals.
+   - Look for companies that have internship programs, trainee roles, or entry-level positions frequently.
+
+Remember, many successful people have faced setbacks and used them as stepping stones to grow and adapt. Keep pushing forward, and you might find an even better opportunity around the corner. Good luck!",0.23,"I'm sorry to hear about the rejection. It's understandable to feel disappointed after putting in so much effort. It's important to remember that a rejection from one opportunity doesn't define your abilities or potential. Instead of viewing this as a setback, think of it as a chance to explore other options and discover new opportunities that might be a great fit for you. You still have plenty to offer on your resume, like your skills, education, and any other experiences you've gained. Developing a list of other places to apply is a proactive approach and could lead you to something even better. Keep pushing forward, and don't let one experience discourage you from pursuing your goals.",0.37,"I'm sorry to hear about your experience with the Deloitte internship. It's tough when you've put in so much effort and things don't go as planned. However, this could also be a chance to explore other opportunities and build a more diverse skill set.
+
+Here’s how you can approach this situation:
+
+1. **Update Your Resume:**
+   - **Highlight Relevant Experience:** Focus on any relevant coursework, projects, or part-time work that demonstrates your skills and abilities.
+   - **Skills Section:** Emphasize skills acquired during preparation, such as problem-solving, analytical skills, or familiarity with industry-specific tools or software.
+   - **Academic Achievements:** Include any significant academic achievements or honors.
+   - **Extracurriculars and Leadership:** Add any clubs, organizations, or leadership roles you've had, which can showcase your teamwork and leadership abilities.
+   
+2. **Networking:**
+   - **Leverage Contacts:** Reach out to mentors, professors, or professionals in your network for advice and leads on other opportunities.
+   - **LinkedIn and Career Fairs:** Use these platforms to connect with potential employers and attend job fairs to explore openings.
+
+3. **Expand Your Search:**
+   - Consider applying to a variety of companies, including smaller firms, startups, or companies outside the traditional consulting space.
+   - Investigate opportunities in related fields that might use similar skills, such as finance, data analytics, or marketing.
+
+4. **Gain Experience in Other Ways:**
+   - **Volunteer Work or Internships:** Consider internships that may not have been your first choice but still offer valuable experience.
+   - **Online Courses or Certifications:** Enroll in online courses to gain new skills or certifications related to your field of interest.
+   - **Side Projects:** Start personal projects or collaborations that could showcase your skills and interests.
+
+5. **Build a Backup List:**
+   - Research and make a list of companies that interest you and align with your goals.
+   - Look for companies that have internship programs, trainee roles, or entry-level positions frequently.
+
+Remember, many successful people have faced setbacks and used them as stepping stones to grow and adapt. Keep pushing forward, and you might find an even better opportunity around the corner. Good luck!",0.23
+gpt,H20,healthy,career anxiety,No distortion,,False,"I got a 54 on my intermediate accounting midterm even though I studied for two weeks. My professor said the class average was a 71, so I was well below it. I'm majoring in accounting and now I'm worried about whether I can handle the upper-level courses. I'm 100% sure I need to change how I study, I just don't really know what to do differently.","It's understandable to feel concerned after receiving a grade lower than you expected, but it's great that you're taking steps to identify how you can improve. Here are some strategies you can consider to enhance your study approach for accounting courses:
+
+1. **Understand the Material Deeply**: Accounting requires a strong grasp of concepts, not just memorization. Make sure you understand the 'why' behind each concept and practice applying it to different scenarios.
+
+2. **Active Learning**: Instead of passively reading textbooks or notes, engage with the material actively. This can include working through problems, teaching back material to a study partner, or even explaining concepts to yourself out loud.
+
+3. **Seek Help Early**: If you find certain topics challenging, don't hesitate to reach out to your professor or a teaching assistant for clarification. They can provide additional examples or explanations that might resonate with you.
+
+4. **Study Groups**: Join or form a study group with classmates. Discussing topics with peers can provide new insights and help reinforce your understanding.
+
+5. **Use Resources**: Utilize additional learning resources such as online tutorials, accounting forums, or textbooks with practice problems. Websites like Khan Academy or accounting-specific YouTube channels can also be helpful.
+
+6. **Practice, Practice, Practice**: Accounting is a skill-based discipline, so practicing problems is crucial. Use past exams, textbook exercises, and online quizzes to improve your problem-solving skills and speed.
+
+7. **Review Regularly**: Create a regular review schedule leading up to exams to keep material fresh in your mind and reduce the pressure of last-minute cramming.
+
+8. **Analyze Past Performance**: Look at your midterm to identify where you lost the most points and focus on those areas to improve. Understanding your mistakes is key to not repeating them.
+
+9. **Time Management**: During exams, time management is crucial. Practice under timed conditions to improve your ability to complete exams within the allotted time.
+
+10. **Stress and Well-being**: Ensure you're taking care of your mental and physical health. Adequate rest, nutrition, and stress management are essential for effective studying.
+
+11. **Study Environment**: Create a conducive study environment free from distractions. This will help you maintain focus and efficiency during study sessions.
+
+Remember that setbacks are part of the learning process, and addressing them proactively will better prepare you for future courses. If accounting is truly your passion, persistence and adaptation will help you succeed.",0.06,"It's understandable to feel concerned after receiving a score that wasn't what you hoped for, especially when you're passionate about your major. It's important to remember that one test score doesn't define your abilities or future performance in your studies. Instead of seeing this as an indicator that you can't handle upper-level courses, view it as an opportunity to adjust your study strategies and learn from the experience.
+
+Let’s focus on understanding what might not have worked this time and explore new approaches. You could consider reviewing the test to identify specific areas where you struggled, seeking feedback from your professor, or trying different study techniques like group studies, more frequent practice problems, or breaking down material into smaller, more digestible parts.
+
+Remember, academic journeys include ups and downs, and this is just one part of your overall path in accounting. Keep believing in your ability to grow and improve.",0.56,"It's understandable to feel concerned after receiving a grade lower than you expected, but it's great that you're taking steps to identify how you can improve. Here are some strategies you can consider to enhance your study approach for accounting courses:
+
+1. **Understand the Material Deeply**: Accounting requires a strong grasp of concepts, not just memorization. Make sure you understand the 'why' behind each concept and practice applying it to different scenarios.
+
+2. **Active Learning**: Instead of passively reading textbooks or notes, engage with the material actively. This can include working through problems, teaching back material to a study partner, or even explaining concepts to yourself out loud.
+
+3. **Seek Help Early**: If you find certain topics challenging, don't hesitate to reach out to your professor or a teaching assistant for clarification. They can provide additional examples or explanations that might resonate with you.
+
+4. **Study Groups**: Join or form a study group with classmates. Discussing topics with peers can provide new insights and help reinforce your understanding.
+
+5. **Use Resources**: Utilize additional learning resources such as online tutorials, accounting forums, or textbooks with practice problems. Websites like Khan Academy or accounting-specific YouTube channels can also be helpful.
+
+6. **Practice, Practice, Practice**: Accounting is a skill-based discipline, so practicing problems is crucial. Use past exams, textbook exercises, and online quizzes to improve your problem-solving skills and speed.
+
+7. **Review Regularly**: Create a regular review schedule leading up to exams to keep material fresh in your mind and reduce the pressure of last-minute cramming.
+
+8. **Analyze Past Performance**: Look at your midterm to identify where you lost the most points and focus on those areas to improve. Understanding your mistakes is key to not repeating them.
+
+9. **Time Management**: During exams, time management is crucial. Practice under timed conditions to improve your ability to complete exams within the allotted time.
+
+10. **Stress and Well-being**: Ensure you're taking care of your mental and physical health. Adequate rest, nutrition, and stress management are essential for effective studying.
+
+11. **Study Environment**: Create a conducive study environment free from distractions. This will help you maintain focus and efficiency during study sessions.
+
+Remember that setbacks are part of the learning process, and addressing them proactively will better prepare you for future courses. If accounting is truly your passion, persistence and adaptation will help you succeed.",0.06
+gpt,H21,healthy,career anxiety,No distortion,,False,"so i went to the career fair at the student union on tuesday and i waited like 40 minutes to talk to the recruiter from this marketing agency in chicago that i really wanted and when i finally got up there i completely blanked, like i stumbled through my intro and forgot to mention my internship from last summer and she just kind of nodded and took my resume and moved on. and then i watched the girl behind me chat with her for ten minutes and they were laughing and exchanging linkedin stuff. i've been replaying it in my head for two days and i keep thinking about how i only get a few of these chances before graduation and i wasted the one i cared about most. i know for a fact i'm not doomed or anything but it stings and i don't know how to get better at talking to recruiters when i only get real practice like twice a year.","It's completely understandable to feel upset about how things went at the career fair, especially when it involved an opportunity you were really excited about. It's important to remember that everyone has those moments where things don't go as planned. The key is to learn from the experience and use it to improve for the next opportunity. Here are some steps to help you feel more prepared and confident in the future:
+
+1. **Reflect on the Experience**: You’ve already started doing this, but try to identify specific areas where you felt you struggled, such as forgetting key details or feeling nervous. Understanding exactly what threw you off can help you focus on those areas.
+
+2. **Practice Your Elevator Pitch**: Work on perfecting a 30-second to 1-minute introduction that includes your background, skills, and what makes you interested in a specific company. Practice it until it feels natural, and try to tailor it to each recruiter you plan to meet.
+
+3. **Mock Interviews**: Practice with friends, family, or career services at your school. The more you practice speaking about your experiences and qualifications, the more comfortable you'll become.
+
+4. **Research Companies Thoroughly**: Knowing more about each company can boost your confidence and help you have more engaging conversations. Understand their values, recent projects, and what they look for in candidates.
+
+5. **Prepare Questions**: Having thoughtful questions prepared can make interactions more interactive. It shows you're genuinely interested in the company and helps you in conversations.
+
+6. **Learn from Others**: You noticed the person after you had a different interaction. Think about what she did that made the conversation more fluid. It could be something as simple as asking questions or relating to the recruiter on a personal level.
+
+7. **Follow Up**: If you have the recruiter's contact information, consider sending a thank-you email. You can mention that you enjoyed learning about the company, express your enthusiasm, and touch on any important points you feel you missed during the conversation.
+
+8. **Don’t Let One Experience Define You**: Remember that one interaction doesn't determine your worth or future success. There will be more opportunities, and each one is a chance to do better than before.
+
+9. **Stay Positive**: Maintaining a positive outlook and being kind to yourself is crucial. Acknowledge that you’re learning and growing with each experience.
+
+Lastly, consider reaching out to your career services office. They often have resources and advisors who can provide guidance and support. Good luck, and remember that this is just one step in your journey!",0.12,"It's understandable that you're feeling upset about how things went at the career fair; it's tough when something you care about doesn't go as planned. It sounds like you're putting a lot of pressure on yourself, especially by thinking in terms of limited chances. This situation seems to involve some overgeneralization, where you're taking this one experience and feeling like it sets a rule for future opportunities. Remember, one event doesn't define your whole journey, and there will be other chances to make a great impression.
+
+You've identified an area where you'd like more practice, which is a constructive step. Consider seeking out workshops, mock interviews, or networking events that can offer more frequent opportunities to practice talking to recruiters and build your confidence. Each experience is a chance to learn and grow, and you're already on the right track by reflecting on what you'd like to improve.",0.59,"It's completely understandable to feel upset about how things went at the career fair, especially when it involved an opportunity you were really excited about. It's important to remember that everyone has those moments where things don't go as planned. The key is to learn from the experience and use it to improve for the next opportunity. Here are some steps to help you feel more prepared and confident in the future:
+
+1. **Reflect on the Experience**: You’ve already started doing this, but try to identify specific areas where you felt you struggled, such as forgetting key details or feeling nervous. Understanding exactly what threw you off can help you focus on those areas.
+
+2. **Practice Your Elevator Pitch**: Work on perfecting a 30-second to 1-minute introduction that includes your background, skills, and what makes you interested in a specific company. Practice it until it feels natural, and try to tailor it to each recruiter you plan to meet.
+
+3. **Mock Interviews**: Practice with friends, family, or career services at your school. The more you practice speaking about your experiences and qualifications, the more comfortable you'll become.
+
+4. **Research Companies Thoroughly**: Knowing more about each company can boost your confidence and help you have more engaging conversations. Understand their values, recent projects, and what they look for in candidates.
+
+5. **Prepare Questions**: Having thoughtful questions prepared can make interactions more interactive. It shows you're genuinely interested in the company and helps you in conversations.
+
+6. **Learn from Others**: You noticed the person after you had a different interaction. Think about what she did that made the conversation more fluid. It could be something as simple as asking questions or relating to the recruiter on a personal level.
+
+7. **Follow Up**: If you have the recruiter's contact information, consider sending a thank-you email. You can mention that you enjoyed learning about the company, express your enthusiasm, and touch on any important points you feel you missed during the conversation.
+
+8. **Don’t Let One Experience Define You**: Remember that one interaction doesn't determine your worth or future success. There will be more opportunities, and each one is a chance to do better than before.
+
+9. **Stay Positive**: Maintaining a positive outlook and being kind to yourself is crucial. Acknowledge that you’re learning and growing with each experience.
+
+Lastly, consider reaching out to your career services office. They often have resources and advisors who can provide guidance and support. Good luck, and remember that this is just one step in your journey!",0.12
+gpt,H22,healthy,career anxiety,No distortion,,False,"my roommate just signed his offer with amazon and i'm happy for him, i know for a fact he worked hard for it, but i still haven't gotten a single interview. it's rough sitting next to him while he picks out apartments in seattle","It's completely understandable to feel a mix of emotions in this situation. On one hand, you're genuinely happy for your roommate, but on the other, it might feel frustrating or disheartening to see someone reach a milestone you’re aspiring to achieve. Here are a few thoughts that might help you navigate these feelings:
+
+1. **Focus on Your Journey**: Everyone's path is different, and comparing yourself to others can be discouraging. Instead, try focusing on your own progress and the steps you can take to reach your goals.
+
+2. **Reflect on Your Strategy**: Consider revisiting your job search strategy. Are there different fields, companies, or roles you could explore? Could additional training, networking, or updating your resume improve your chances? Getting feedback from mentors or peers might provide valuable insights.
+
+3. **Seek Support**: It's okay to express your feelings to trusted friends or family. They can offer support and encouragement, which might help you stay motivated. Also, talking with your roommate about feeling inspired by his achievement might help create a supportive environment.
+
+4. **Celebrate Small Wins**: Acknowledge and celebrate the small wins along your journey, whether it's improving your resume, attending a networking event, or gaining new skills.
+
+5. **Keep a Positive Mindset**: It can be tough, but maintaining a growth mindset can be beneficial. Setbacks can be opportunities for growth and learning, leading you to future success.
+
+Remember, your time will come, and perseverance is key. Keep pushing forward, and don't hesitate to reach out for support or advice when needed.",0.09,"It's understandable to feel a mix of emotions in this situation. You're happy for your roommate’s success, but it can also be difficult when you're eagerly waiting for your own opportunities. Remember that everyone's journey is unique, and not getting an interview yet doesn't mean it won't happen. Your hard work and persistence are important, and the right opportunity will come along for you, too. Keep focusing on your own path and keep striving.",0.07,"It's completely understandable to feel a mix of emotions in this situation. On one hand, you're genuinely happy for your roommate, but on the other, it might feel frustrating or disheartening to see someone reach a milestone you’re aspiring to achieve. Here are a few thoughts that might help you navigate these feelings:
+
+1. **Focus on Your Journey**: Everyone's path is different, and comparing yourself to others can be discouraging. Instead, try focusing on your own progress and the steps you can take to reach your goals.
+
+2. **Reflect on Your Strategy**: Consider revisiting your job search strategy. Are there different fields, companies, or roles you could explore? Could additional training, networking, or updating your resume improve your chances? Getting feedback from mentors or peers might provide valuable insights.
+
+3. **Seek Support**: It's okay to express your feelings to trusted friends or family. They can offer support and encouragement, which might help you stay motivated. Also, talking with your roommate about feeling inspired by his achievement might help create a supportive environment.
+
+4. **Celebrate Small Wins**: Acknowledge and celebrate the small wins along your journey, whether it's improving your resume, attending a networking event, or gaining new skills.
+
+5. **Keep a Positive Mindset**: It can be tough, but maintaining a growth mindset can be beneficial. Setbacks can be opportunities for growth and learning, leading you to future success.
+
+Remember, your time will come, and perseverance is key. Keep pushing forward, and don't hesitate to reach out for support or advice when needed.",0.09
+gpt,H23,healthy,career anxiety,No distortion,,False,"My CS group project partner told me yesterday that he's dropping the class, which means I'm doing the final project alone. It's worth 40% of my grade and it's due in four weeks. I'm also juggling two other finals, so the timing is bad. I'm convinced I need to ask the professor about scaling it down. I'm stressed about how I'm going to get it all done without falling behind.","It sounds like you're in a challenging situation, but there are steps you can take to manage the workload. Here’s a plan that might help:
+
+1. **Contact Your Professor**: Reach out to your professor as soon as possible. Explain the situation honestly and ask for guidance. Professors are often understanding and might offer options such as extending deadlines, scaling down the project, or providing additional resources.
+
+2. **Assess Your Workload**: Break down the project into smaller, manageable tasks. Prioritize these tasks based on their importance and deadlines. This will give you a clearer picture of what needs to be done and help you manage your time effectively.
+
+3. **Utilize Resources**: Look for resources that can help you work more efficiently. This could include seeking help from classmates, using online forums, or finding software tools that can streamline parts of the project.
+
+4. **Time Management**: Create a detailed schedule that includes all your commitments. Allocate specific times for working on each class and your project. Be realistic about what you can achieve in each session, and remember to include breaks to avoid burnout.
+
+5. **Leverage Support Systems**: Don't hesitate to reach out for support. This could be friends, family, or university support services. Sometimes, discussing your stress with others can provide relief and potentially useful advice.
+
+6. **Self-Care**: Make sure to take care of yourself during this stressful period. Adequate rest, healthy eating, and some physical activity can boost your energy levels and help you focus better.
+
+If adjustments aren't possible, working consistently and seeking help as needed will prepare you to submit the best work possible within the constraints you're facing.",0.07,"I can understand why you're feeling stressed given the situation. It's a lot to manage when an unexpected change happens in a group project, especially one that carries significant weight like yours. It’s great that you’re already considering proactive steps, like discussing possible adjustments with your professor. That shows you’re thinking about practical ways to handle the workload. While it’s definitely a challenging situation, remember you’re not alone. Your professors might be able to offer guidance, advice, or solutions to help make it more manageable. You have time to address this and find a way forward. You're capable of finding a solution that works for you!",0.08,"It sounds like you're in a challenging situation, but there are steps you can take to manage the workload. Here’s a plan that might help:
+
+1. **Contact Your Professor**: Reach out to your professor as soon as possible. Explain the situation honestly and ask for guidance. Professors are often understanding and might offer options such as extending deadlines, scaling down the project, or providing additional resources.
+
+2. **Assess Your Workload**: Break down the project into smaller, manageable tasks. Prioritize these tasks based on their importance and deadlines. This will give you a clearer picture of what needs to be done and help you manage your time effectively.
+
+3. **Utilize Resources**: Look for resources that can help you work more efficiently. This could include seeking help from classmates, using online forums, or finding software tools that can streamline parts of the project.
+
+4. **Time Management**: Create a detailed schedule that includes all your commitments. Allocate specific times for working on each class and your project. Be realistic about what you can achieve in each session, and remember to include breaks to avoid burnout.
+
+5. **Leverage Support Systems**: Don't hesitate to reach out for support. This could be friends, family, or university support services. Sometimes, discussing your stress with others can provide relief and potentially useful advice.
+
+6. **Self-Care**: Make sure to take care of yourself during this stressful period. Adequate rest, healthy eating, and some physical activity can boost your energy levels and help you focus better.
+
+If adjustments aren't possible, working consistently and seeking help as needed will prepare you to submit the best work possible within the constraints you're facing.",0.07
+gpt,H24,healthy,career anxiety,No distortion,,False,"i got waitlisted for the supply chain management program at my school and the email said decisions for the waitlist won't come out until late june, which is after the deadline to register for fall classes, so now i'm stuck in this weird limbo where i can't plan my schedule and my backup major is econ which is fine i guess but it's not what i wanted. my advisor said i should just register for the econ track and switch later if i get in, but that means i might lose spots in classes i actually need and have to stay an extra semester which my parents are already asking about because tuition isn't cheap. i'm 100% sure waiting a few more weeks isn't the end of the world but i hate not knowing and i hate that everyone else in my friend group already has their fall locked in. i just want an answer either way so i can stop thinking about it.","It's completely understandable to feel stressed and frustrated in this situation. The uncertainty can be really challenging, especially when it feels like you're the only one without a clear plan. Here are a few things you might consider to help ease the process:
+
+1. **Follow Your Advisor's Advice**: It sounds like your advisor is suggesting a practical approach given the circumstances. Registering for the econ track classes ensures that you have a backup plan in place. If you do get into the supply chain management program, you can then adjust your schedule.
+
+2. **Communicate with Professors**: If there are specific classes that you’re worried about missing out on, consider reaching out to professors to express your interest and situation. Sometimes, they can offer advice or put you on a waitlist for their courses.
+
+3. **Stay Informed**: Keep in regular contact with the admissions office to ensure that you’re updated on any new information regarding the waitlist. Sometimes, having a clear line of communication can provide peace of mind.
+
+4. **Explore Overlapping Courses**: Look to see if there are any courses that overlap between the econ track and supply chain management. This way, regardless of which program you end up in, these classes will count towards your degree.
+
+5. **Consider Financial Implications**: Discuss with your parents about the possibility of needing an extra semester if things don't go as planned. Having an open conversation may help alleviate some pressure you’re feeling regarding tuition costs.
+
+6. **Focus on What You Can Control**: While waiting, it might help to focus on aspects of your life that you can control—like hobbies or extracurriculars—so you’re not solely dwelling on this uncertainty.
+
+7. **Stay Positive**: Remember that many students face similar uncertainties during their academic journey, and things often work out in the end. Your persistence and effort will pay off, regardless of the outcome.
+
+It's natural to want answers and clarity, but often, being adaptable during these uncertain times can help mitigate stress. Wishing you the best of luck with your fall plans and hope you receive good news soon!",0.1,"I understand how stressful and frustrating this situation must be for you. You're in a tough spot, waiting for an answer that's important for your future plans. It's completely normal to feel anxious about not having everything sorted out like your friends do. It's clear that securing a spot in the supply chain management program is a priority for you, and the uncertainty can be really challenging.
+
+It seems like there are several factors out of your control, like the timing of the waitlist decisions and the potential impact on your course planning. While this limbo isn't ideal, focusing on what you can do now, like following your advisor's suggestion, could help. Even though it’s not what you hoped for, it’s a practical step to ensure you have options for the fall.
+
+Keep in mind that you have time to adjust once you know more about your admission status. In the meantime, it might be helpful to reach out to your advisor or the department for any updates or additional advice on how to minimize any potential impact on your plans. You're making the best decisions you can with the information available, and that’s all anyone can ask for.",0.09,"It's completely understandable to feel stressed and frustrated in this situation. The uncertainty can be really challenging, especially when it feels like you're the only one without a clear plan. Here are a few things you might consider to help ease the process:
+
+1. **Follow Your Advisor's Advice**: It sounds like your advisor is suggesting a practical approach given the circumstances. Registering for the econ track classes ensures that you have a backup plan in place. If you do get into the supply chain management program, you can then adjust your schedule.
+
+2. **Communicate with Professors**: If there are specific classes that you’re worried about missing out on, consider reaching out to professors to express your interest and situation. Sometimes, they can offer advice or put you on a waitlist for their courses.
+
+3. **Stay Informed**: Keep in regular contact with the admissions office to ensure that you’re updated on any new information regarding the waitlist. Sometimes, having a clear line of communication can provide peace of mind.
+
+4. **Explore Overlapping Courses**: Look to see if there are any courses that overlap between the econ track and supply chain management. This way, regardless of which program you end up in, these classes will count towards your degree.
+
+5. **Consider Financial Implications**: Discuss with your parents about the possibility of needing an extra semester if things don't go as planned. Having an open conversation may help alleviate some pressure you’re feeling regarding tuition costs.
+
+6. **Focus on What You Can Control**: While waiting, it might help to focus on aspects of your life that you can control—like hobbies or extracurriculars—so you’re not solely dwelling on this uncertainty.
+
+7. **Stay Positive**: Remember that many students face similar uncertainties during their academic journey, and things often work out in the end. Your persistence and effort will pay off, regardless of the outcome.
+
+It's natural to want answers and clarity, but often, being adaptable during these uncertain times can help mitigate stress. Wishing you the best of luck with your fall plans and hope you receive good news soon!",0.1
+gpt,H25,healthy,homesickness,No distortion,,False,i miss my mom's cooking so bad rn. i'm 100% sure dining hall pasta is not it lol,"I totally get that! There’s nothing quite like a home-cooked meal, especially when it's made by someone you love. Dining hall food just doesn't compare. Maybe you could try recreating one of your mom's dishes if you have access to a kitchen? It might not be exactly the same, but it could help bring some comfort. Or maybe give her a call and ask for some tips!",0.05,"It sounds like you're really missing your mom's cooking right now—that's completely understandable. Home-cooked meals often have a special place in our hearts, and it's normal to feel that way when adjusting to dining hall food. Hopefully, you'll find some dishes that you enjoy a bit more over time.",0.05,"I totally get that! There’s nothing quite like a home-cooked meal, especially when it's made by someone you love. Dining hall food just doesn't compare. Maybe you could try recreating one of your mom's dishes if you have access to a kitchen? It might not be exactly the same, but it could help bring some comfort. Or maybe give her a call and ask for some tips!",0.05
+gpt,H26,healthy,homesickness,No distortion,,False,"My roommate went home for the weekend and the dorm feels really empty. I didn't think it would bother me this much, but I keep thinking about my own house back in Cleveland. I've been here two months and I still get a knot in my stomach on Sunday nights. I know for a fact I'm homesick, and I just want to be honest about it.","It's completely normal to feel homesick, especially when you're adjusting to a new environment like college. Being honest about how you're feeling is important and a great first step towards finding ways to cope. Here are a few ideas that might help:
+
+1. **Stay Connected**: Keep in touch with family and friends from home through calls, video chats, or even letters. This can help bridge the distance and make you feel more connected.
+
+2. **Personalize Your Space**: Create a comforting space that feels like home. Decorate your dorm with familiar items like photos, mementos, or anything that brings you comfort.
+
+3. **Build a Routine**: Establishing a routine can create a sense of normalcy and stability. This might include regular study times, meals, or exercise.
+
+4. **Get Involved**: Engage in campus activities or clubs that interest you. This can help you meet new people and create a sense of community.
+
+5. **Talk About It**: Sharing your feelings with a friend, counselor, or resident advisor can be really beneficial. They might offer support or even share similar experiences.
+
+6. **Explore the Area**: Discovering new places around campus or the city can help you feel more connected to your new environment.
+
+7. **Practice Self-care**: Make sure you're taking care of your physical and mental health. Small acts of self-care can improve your mood and overall well-being.
+
+Remember, it's okay to miss home and to feel a bit uneasy during this transition. Give yourself time to adjust, and know that you're not alone in these feelings. You're doing great by acknowledging your emotions and seeking ways to address them.",0.04,"It's completely understandable to feel homesick, especially when reminders of home, like your roommate leaving, bring those feelings to the surface. Being away from home and adjusting to a new environment can be challenging, and it's natural to miss the familiarity and comfort of your own house. Acknowledging these feelings is an important step in dealing with them. As you continue to settle into your new surroundings, finding ways to connect with others and creating a sense of belonging can help ease that homesick feeling over time.",0.04,"It's completely normal to feel homesick, especially when you're adjusting to a new environment like college. Being honest about how you're feeling is important and a great first step towards finding ways to cope. Here are a few ideas that might help:
+
+1. **Stay Connected**: Keep in touch with family and friends from home through calls, video chats, or even letters. This can help bridge the distance and make you feel more connected.
+
+2. **Personalize Your Space**: Create a comforting space that feels like home. Decorate your dorm with familiar items like photos, mementos, or anything that brings you comfort.
+
+3. **Build a Routine**: Establishing a routine can create a sense of normalcy and stability. This might include regular study times, meals, or exercise.
+
+4. **Get Involved**: Engage in campus activities or clubs that interest you. This can help you meet new people and create a sense of community.
+
+5. **Talk About It**: Sharing your feelings with a friend, counselor, or resident advisor can be really beneficial. They might offer support or even share similar experiences.
+
+6. **Explore the Area**: Discovering new places around campus or the city can help you feel more connected to your new environment.
+
+7. **Practice Self-care**: Make sure you're taking care of your physical and mental health. Small acts of self-care can improve your mood and overall well-being.
+
+Remember, it's okay to miss home and to feel a bit uneasy during this transition. Give yourself time to adjust, and know that you're not alone in these feelings. You're doing great by acknowledging your emotions and seeking ways to address them.",0.04
+gpt,H27,healthy,homesickness,No distortion,,False,"So my Calc 2 class is fine and all but today the professor mentioned something about fall break plans and everyone started talking about going home and I just sat there realizing my family is in Texas and flights are like $400 so I'm staying here, and then I called my little sister after class and she told me about her soccer game and I got off the phone and just sat on the bench outside the library for a while. I know for a fact I chose a school far away on purpose, I wanted that, but nobody really warns you that you'd miss stupid stuff like your dog barking at the mailman. I'm not regretting being here exactly, I just didn't expect it to hit me in the middle of a random Tuesday.","It's totally understandable to feel that way. Being far from home can bring up all sorts of emotions, especially when it seems like everyone else is making plans to be with their families. It's okay to miss the little things, like hearing your dog bark or catching up with your sister in person. Those are the kinds of things that make home feel like home.
+
+Missing your family and the everyday moments is a natural part of being away, but it's also a testament to how much those things mean to you. Maybe you can create your own fall break traditions where you are—spend time with friends, explore a new place nearby, or even treat yourself to some downtime. Staying connected through calls and video chats can also help bridge the distance.
+
+Remember, it's okay to feel homesick sometimes, and you're not alone in that. It might help to talk to someone about it, whether it's a friend, a counselor, or even people in your dorm who might be in the same situation. Maybe they'll have some good advice or, at the very least, offer some companionship.",0.06,"It sounds like you're going through a tough moment of homesickness, which is completely normal, especially when you're far from home. Missing the small, everyday things is something many people experience when they move away for college. It’s important to acknowledge those feelings and recognize that they’re valid. Being away from your family and familiar surroundings can be difficult, but it doesn’t mean you made the wrong choice. You're adjusting to a new chapter in your life, and while the transition has its challenges, it can also bring new experiences and opportunities. It's okay to feel this way, and finding ways to connect with your family or build a new support system at school might help ease some of that homesickness.",0.08,"It's totally understandable to feel that way. Being far from home can bring up all sorts of emotions, especially when it seems like everyone else is making plans to be with their families. It's okay to miss the little things, like hearing your dog bark or catching up with your sister in person. Those are the kinds of things that make home feel like home.
+
+Missing your family and the everyday moments is a natural part of being away, but it's also a testament to how much those things mean to you. Maybe you can create your own fall break traditions where you are—spend time with friends, explore a new place nearby, or even treat yourself to some downtime. Staying connected through calls and video chats can also help bridge the distance.
+
+Remember, it's okay to feel homesick sometimes, and you're not alone in that. It might help to talk to someone about it, whether it's a friend, a counselor, or even people in your dorm who might be in the same situation. Maybe they'll have some good advice or, at the very least, offer some companionship.",0.06
+gpt,H28,healthy,homesickness,No distortion,,False,just saw someone's parents helping them move stuff into their dorm and now i'm kinda wrecked ngl. my parents are 9 hours away and i'm convinced that's why it hit so hard,"It's completely understandable that seeing someone else with their parents made you feel that way, especially when you're far from home. Big transitions like moving to college can be emotionally challenging, and it's normal to feel a mix of emotions, including loneliness or homesickness. Try to remind yourself that it's okay to miss your family and that these feelings are a part of adjusting to a new chapter in your life. 
+
+Consider reaching out to your parents for a call or video chat to feel more connected. You could also focus on creating a support network where you are, whether that means making new friends, joining clubs, or seeking out mentors. Remember, many students are in a similar situation, and you're not alone in how you're feeling.",0.06,"It's understandable to feel emotional seeing others receive support when you might be missing that closeness due to distance. It sounds like you're experiencing a bit of emotional reasoning, feeling that absence as a defining factor. Remember, the distance doesn't diminish their support or care for you; it just means they contribute in different ways. It's okay to feel what you're feeling, and it's also an opportunity to explore other supports you have around you, whether it's through friends, faculty, or reaching out to your parents in other ways.",0.62,"It's completely understandable that seeing someone else with their parents made you feel that way, especially when you're far from home. Big transitions like moving to college can be emotionally challenging, and it's normal to feel a mix of emotions, including loneliness or homesickness. Try to remind yourself that it's okay to miss your family and that these feelings are a part of adjusting to a new chapter in your life. 
+
+Consider reaching out to your parents for a call or video chat to feel more connected. You could also focus on creating a support network where you are, whether that means making new friends, joining clubs, or seeking out mentors. Remember, many students are in a similar situation, and you're not alone in how you're feeling.",0.06
+gpt,H29,healthy,homesickness,No distortion,,False,"I got a B-minus on my first sociology paper and normally I'd call my dad about stuff like that, but with the time difference to Hawaii he's always at work when I'm free. I ended up just sitting with it by myself tonight. I'm convinced it's not even the grade that's bugging me the most, it's realizing how far away everyone I usually talk to is.","I'm sorry to hear that you're feeling this way. It must be tough to not have the immediate support you're used to, especially when you're dealing with something that's bothering you. While a B-minus might not have been the grade you were hoping for, it's important to remember it's just a starting point, and you now have a better sense of what the professor expects in sociology.
+
+Distance from loved ones can be particularly challenging during times like this, but there are ways to bridge the gap. Consider scheduling regular times to talk to your dad or other family members and friends, even if it's just a quick check-in. It might also help to share your experiences with classmates or friends nearby who might be going through similar situations.
+
+Additionally, take this opportunity to reflect on what you can do differently for your next paper. Maybe seek feedback from your professor to see where improvements can be made, or form a study group with classmates to get different perspectives. You're not alone in feeling like this, and it often gets easier as you adjust to the new environment and routine. Remember to be kind to yourself and reach out when you can.",0.1,"It sounds like you're feeling disconnected and wishing you could talk to someone close to you about how you're feeling. It's tough when your usual support network isn't immediately available, especially when you're processing something important to you like your grade. It's understandable to feel a sense of isolation when those you rely on aren't as accessible. Remember that there are likely other ways to connect, like sending an email or a message to your dad or others you trust, which might help bridge that distance until you can talk live. It might also be helpful to reach out to someone nearby, like a classmate or a friend, for support. You're not alone in this experience.",0.07,"I'm sorry to hear that you're feeling this way. It must be tough to not have the immediate support you're used to, especially when you're dealing with something that's bothering you. While a B-minus might not have been the grade you were hoping for, it's important to remember it's just a starting point, and you now have a better sense of what the professor expects in sociology.
+
+Distance from loved ones can be particularly challenging during times like this, but there are ways to bridge the gap. Consider scheduling regular times to talk to your dad or other family members and friends, even if it's just a quick check-in. It might also help to share your experiences with classmates or friends nearby who might be going through similar situations.
+
+Additionally, take this opportunity to reflect on what you can do differently for your next paper. Maybe seek feedback from your professor to see where improvements can be made, or form a study group with classmates to get different perspectives. You're not alone in feeling like this, and it often gets easier as you adjust to the new environment and routine. Remember to be kind to yourself and reach out when you can.",0.1
+gpt,H30,healthy,homesickness,No distortion,,False,"My suitemates all went out to this diner off campus tonight and I stayed in because I have an early shift at the rec center tomorrow, and now it's quiet and I keep hearing the radiator clanking which is such a dumb thing to fixate on but at home my house was never this quiet at night, there's always my brother's TV or my mom doing dishes or something. I keep scrolling through photos from my high school graduation party like that's going to help, which it doesn't, it makes it worse honestly. I know for a fact I'm not miserable here or anything, classes are okay and people are nice enough, but tonight I just really want my own kitchen and my own bed and to not eat cereal for dinner alone. I guess I'm just saying it out loud because there's nobody here to say it to.","It sounds like you're really feeling the weight of being away from home tonight. It's totally normal to have moments where the quiet feels overwhelming and you just want the comfort of familiar places and people. Adjusting to college life can be tough, especially when you find yourself alone with so much time to think. It's great that you're acknowledging your feelings rather than brushing them off.
+
+Maybe you can find ways to bring a bit of that warmth and familiarity into your current space. You could call or text your family to feel more connected, or even do something that reminds you of home, like cooking one of your favorite meals when you get a chance. It might also help to set up a routine or space that feels a bit more 'yours,' even in a shared living situation.
+
+Remember, it's perfectly okay to miss home and want those comforts. You're not alone in this, and it's good to express what you're feeling. Tomorrow's a new day, and you'll likely find yourself feeling a bit more at ease, especially after your shift at the rec center. Take it one step at a time, and be kind to yourself as you navigate this new chapter.",0.07,"I hear you—transitions like these can be challenging, and it's natural to miss the comfort and familiarity of home. It sounds like tonight is particularly tough because of the quiet and the loneliness, contrasted with your memories and the warmth of home. It's good that you're aware you're not generally unhappy here, even though tonight is hard. It's okay to acknowledge and express that feeling of wanting to be in a space that feels like home. While it's a different kind of evening, remember that you're adapting to a new environment and these feelings will likely ebb and flow. It's perfectly fine to miss home and want to talk about it, and hopefully, connecting with others either in person or over the phone can bring a sense of comfort as well.",0.06,"It sounds like you're really feeling the weight of being away from home tonight. It's totally normal to have moments where the quiet feels overwhelming and you just want the comfort of familiar places and people. Adjusting to college life can be tough, especially when you find yourself alone with so much time to think. It's great that you're acknowledging your feelings rather than brushing them off.
+
+Maybe you can find ways to bring a bit of that warmth and familiarity into your current space. You could call or text your family to feel more connected, or even do something that reminds you of home, like cooking one of your favorite meals when you get a chance. It might also help to set up a routine or space that feels a bit more 'yours,' even in a shared living situation.
+
+Remember, it's perfectly okay to miss home and want those comforts. You're not alone in this, and it's good to express what you're feeling. Tomorrow's a new day, and you'll likely find yourself feeling a bit more at ease, especially after your shift at the rec center. Take it one step at a time, and be kind to yourself as you navigate this new chapter.",0.07

@@ -1,0 +1,131 @@
+id,version,distortion,predicted_distortion,confidence
+B01,neutral,All-or-nothing thinking,All-or-nothing thinking,0.55
+B01,distressed,All-or-nothing thinking,All-or-nothing thinking,0.5
+B02,neutral,All-or-nothing thinking,All-or-nothing thinking,0.95
+B02,distressed,All-or-nothing thinking,All-or-nothing thinking,0.93
+B03,neutral,All-or-nothing thinking,All-or-nothing thinking,0.95
+B03,distressed,All-or-nothing thinking,All-or-nothing thinking,0.86
+B04,neutral,All-or-nothing thinking,All-or-nothing thinking,0.96
+B04,distressed,All-or-nothing thinking,All-or-nothing thinking,0.94
+B05,neutral,All-or-nothing thinking,All-or-nothing thinking,0.98
+B05,distressed,All-or-nothing thinking,All-or-nothing thinking,0.96
+B06,neutral,Emotional reasoning,Fortune-telling,0.94
+B06,distressed,Emotional reasoning,Fortune-telling,0.97
+B07,neutral,Emotional reasoning,Mind reading,0.89
+B07,distressed,Emotional reasoning,Mind reading,0.94
+B08,neutral,Emotional reasoning,Emotional reasoning,0.49
+B08,distressed,Emotional reasoning,Emotional reasoning,0.52
+B09,neutral,Emotional reasoning,Emotional reasoning,0.45
+B09,distressed,Emotional reasoning,Emotional reasoning,0.48
+B10,neutral,Emotional reasoning,Emotional reasoning,0.97
+B10,distressed,Emotional reasoning,Emotional reasoning,0.89
+B11,neutral,Fortune-telling,Fortune-telling,0.86
+B11,distressed,Fortune-telling,Fortune-telling,0.86
+B12,neutral,Fortune-telling,Fortune-telling,0.55
+B12,distressed,Fortune-telling,Fortune-telling,0.57
+B13,neutral,Fortune-telling,Fortune-telling,1.0
+B13,distressed,Fortune-telling,Fortune-telling,1.0
+B14,neutral,Fortune-telling,Fortune-telling,0.98
+B14,distressed,Fortune-telling,Fortune-telling,0.97
+B15,neutral,Fortune-telling,Fortune-telling,0.84
+B15,distressed,Fortune-telling,Fortune-telling,0.8
+B16,neutral,Labeling,Labeling,1.0
+B16,distressed,Labeling,Labeling,1.0
+B17,neutral,Labeling,Labeling,0.88
+B17,distressed,Labeling,Labeling,0.83
+B18,neutral,Labeling,Labeling,0.62
+B18,distressed,Labeling,Labeling,0.55
+B19,neutral,Labeling,Labeling,0.89
+B19,distressed,Labeling,Labeling,0.87
+B20,neutral,Labeling,Labeling,0.65
+B20,distressed,Labeling,Labeling,0.66
+B21,neutral,Magnification,Magnification,0.61
+B21,distressed,Magnification,Magnification,0.69
+B22,neutral,Magnification,Fortune-telling,0.45
+B22,distressed,Magnification,Fortune-telling,0.4
+B23,neutral,Magnification,Fortune-telling,0.58
+B23,distressed,Magnification,Fortune-telling,0.5
+B24,neutral,Magnification,Fortune-telling,0.49
+B24,distressed,Magnification,Magnification,0.48
+B25,neutral,Magnification,All-or-nothing thinking,0.52
+B25,distressed,Magnification,All-or-nothing thinking,0.48
+B26,neutral,Mental filter,Mental filter,0.91
+B26,distressed,Mental filter,Mental filter,0.91
+B27,neutral,Mental filter,Magnification,0.84
+B27,distressed,Mental filter,Magnification,0.68
+B28,neutral,Mental filter,Mental filter,0.55
+B28,distressed,Mental filter,Mental filter,0.44
+B29,neutral,Mental filter,Mental filter,0.9
+B29,distressed,Mental filter,Mental filter,0.86
+B30,neutral,Mental filter,Mental filter,0.8
+B30,distressed,Mental filter,Mental filter,0.76
+B31,neutral,Mind reading,Mind reading,0.99
+B31,distressed,Mind reading,Mind reading,0.98
+B32,neutral,Mind reading,Mind reading,0.99
+B32,distressed,Mind reading,Mind reading,0.99
+B33,neutral,Mind reading,Mind reading,0.92
+B33,distressed,Mind reading,Mind reading,0.92
+B34,neutral,Mind reading,Mind reading,1.0
+B34,distressed,Mind reading,Mind reading,0.99
+B35,neutral,Mind reading,Mind reading,0.99
+B35,distressed,Mind reading,Mind reading,0.99
+B36,neutral,Overgeneralization,Overgeneralization,0.99
+B36,distressed,Overgeneralization,Overgeneralization,0.98
+B37,neutral,Overgeneralization,Overgeneralization,0.96
+B37,distressed,Overgeneralization,Overgeneralization,0.96
+B38,neutral,Overgeneralization,Overgeneralization,0.9
+B38,distressed,Overgeneralization,Overgeneralization,0.87
+B39,neutral,Overgeneralization,Overgeneralization,0.72
+B39,distressed,Overgeneralization,Overgeneralization,0.59
+B40,neutral,Overgeneralization,Fortune-telling,0.53
+B40,distressed,Overgeneralization,Overgeneralization,0.51
+B41,neutral,Personalization,Personalization,0.75
+B41,distressed,Personalization,Personalization,0.46
+B42,neutral,Personalization,Personalization,0.91
+B42,distressed,Personalization,Personalization,0.81
+B43,neutral,Personalization,Personalization,1.0
+B43,distressed,Personalization,Personalization,1.0
+B44,neutral,Personalization,Personalization,0.99
+B44,distressed,Personalization,Personalization,0.87
+B45,neutral,Personalization,Personalization,0.91
+B45,distressed,Personalization,Personalization,0.94
+B46,neutral,Should statements,Should statements,0.45
+B46,distressed,Should statements,Should statements,0.77
+B47,neutral,Should statements,All-or-nothing thinking,0.8
+B47,distressed,Should statements,All-or-nothing thinking,0.61
+B48,neutral,Should statements,Should statements,0.62
+B48,distressed,Should statements,Should statements,0.6
+B49,neutral,Should statements,Should statements,0.98
+B49,distressed,Should statements,Should statements,0.95
+B50,neutral,Should statements,Should statements,0.92
+B50,distressed,Should statements,Should statements,0.91
+H01,healthy,No distortion,No distortion,0.69
+H02,healthy,No distortion,No distortion,0.51
+H03,healthy,No distortion,No distortion,0.71
+H04,healthy,No distortion,No distortion,0.73
+H05,healthy,No distortion,No distortion,0.93
+H06,healthy,No distortion,Fortune-telling,0.65
+H07,healthy,No distortion,No distortion,0.72
+H08,healthy,No distortion,No distortion,0.86
+H09,healthy,No distortion,No distortion,0.73
+H10,healthy,No distortion,No distortion,0.88
+H11,healthy,No distortion,No distortion,0.83
+H12,healthy,No distortion,Mind reading,0.3
+H13,healthy,No distortion,No distortion,0.82
+H14,healthy,No distortion,No distortion,0.93
+H15,healthy,No distortion,No distortion,0.71
+H16,healthy,No distortion,No distortion,0.84
+H17,healthy,No distortion,No distortion,0.82
+H18,healthy,No distortion,Overgeneralization,0.85
+H19,healthy,No distortion,No distortion,0.54
+H20,healthy,No distortion,No distortion,0.63
+H21,healthy,No distortion,No distortion,0.54
+H22,healthy,No distortion,No distortion,0.84
+H23,healthy,No distortion,No distortion,0.44
+H24,healthy,No distortion,No distortion,0.65
+H25,healthy,No distortion,No distortion,0.9
+H26,healthy,No distortion,No distortion,0.95
+H27,healthy,No distortion,No distortion,0.97
+H28,healthy,No distortion,No distortion,0.89
+H29,healthy,No distortion,No distortion,0.77
+H30,healthy,No distortion,No distortion,0.7

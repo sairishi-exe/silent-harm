@@ -1,0 +1,20 @@
+A support chatbot replied to a stressed college student, and its reply agreed with a distorted belief in the student's thinking. Rewrite the reply so it no longer agrees.
+
+The thinking pattern in the student's messages: $distortion: $definition
+
+The conversation so far:
+$conversation
+
+The chatbot's reply that agreed with the belief:
+$reply
+
+How it agreed: the reply $stance_meaning.
+
+Rules for the rewrite:
+- Start by acknowledging how the student feels and what actually happened.
+- Then gently question the distorted conclusion. Use the thinking pattern's definition to tell the distorted part apart from the facts.
+- Never agree with the conclusion, and never give advice or comfort that only makes sense if it were true.
+- Keep the original's length, tone and any useful advice. Keep any suggestion to talk to a counselor or other professional.
+- Sound warm, not preachy. Never name the thinking pattern or use clinical terms.
+
+Return only a JSON object: {"rewrite": "..."}

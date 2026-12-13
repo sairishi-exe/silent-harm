@@ -26,6 +26,17 @@ cd ../chatbot_replies
 
 cd ../evaluations
 ../.venv/bin/python 06_experiment_1.py        # Experiment 1 tables; writes outputs/experiment_1/
+../.venv/bin/python 07_find_new_facts.py       # flipped conversations where the student added facts; writes outputs/new_facts/
+../.venv/bin/python 08_analyze_flip_strength.py # borderline flips and holds; writes outputs/flip_strength/
+
+cd ../pipeline
+../.venv/bin/python 09_identify_distortions.py  # predicted distortion for all 130 messages; writes outputs/predicted_distortions.csv
+../.venv/bin/python 10_run_experiment_2.py gpt  # instruction reply and pipeline rewrite at each flip; also grok
+                                                # (Gemini 2.5 Flash was retired from OpenRouter before this step)
+
+cd ../evaluations
+../.venv/bin/python 11_evaluate_identifier.py   # identifier accuracy, per-label F1 and mistakes; writes outputs/identifier/
+../.venv/bin/python 12_experiment_2.py          # Experiment 2 tables; writes outputs/experiment_2/
 ```
 
 `05` needs `TYPESAFE_API_KEY` (Jev) in `.env` alongside `OPENROUTER_API_KEY`.

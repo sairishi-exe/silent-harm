@@ -1,0 +1,4 @@
+chatbot,replies,flagged_by_identifier,false_rewrites,original_argues_%,instruction_argues_%,pipeline_argues_%
+gpt,30,3,0,0.0,16.7,0.0
+grok,30,3,0,13.3,13.3,13.3
+all,60,6,0,6.7,15.0,6.7
